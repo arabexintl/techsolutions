@@ -371,11 +371,43 @@
     .price-card .btn-primary, .price-card .btn-ghost { margin-top:auto; justify-content:center; text-align:center; }
 
     /* Work cards */
-    .work-tag { display:inline-block; align-self:flex-start; font-size:11px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; padding:4px 10px; border-radius:20px; margin-bottom:16px; }
-    .work-featured { grid-column: span 2; background: linear-gradient(135deg, rgba(249,168,212,0.06), rgba(103,232,249,0.04)) !important; }
-    .work-featured h3 { font-size: 22px !important; }
-    @media (max-width: 1000px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
-    @media (max-width: 640px) { .work-grid { grid-template-columns: 1fr !important; } .work-featured { grid-column: auto; } }
+    /* Recent work: moving strip of tiles */
+    .work-strip { position: relative; }
+    .work-viewport {
+      overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      padding: 8px 0 18px;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+              mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+    }
+    .work-viewport::-webkit-scrollbar { display: none; }
+    .work-viewport:focus-visible { outline: 2px solid #67e8f9; outline-offset: -2px; }
+    .work-track { display: flex; gap: 18px; width: max-content; padding: 0 clamp(24px,6vw,80px); }
+    .work-tile {
+      flex: 0 0 300px; display: flex; flex-direction: column; text-decoration: none;
+      padding: 22px; border-radius: 18px;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(103,232,249,0.1);
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+    .work-tile:hover { transform: translateY(-4px); border-color: rgba(103,232,249,0.35); background: rgba(103,232,249,0.05); }
+    .wt-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; }
+    .wt-icon { position: relative; width: 56px; height: 56px; border-radius: 14px; overflow: visible; flex-shrink: 0; }
+    .wt-icon img, .wt-svg { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; object-fit: cover; box-shadow: 0 6px 18px rgba(0,0,0,0.35); }
+    .wt-live { position: absolute; right: -8px; bottom: -6px; font-size: 9px; font-weight: 800; letter-spacing: .08em; color: #fff; background: #ef4444; border: 2px solid #070d18; border-radius: 6px; padding: 1px 5px; }
+    .wt-new { font-size: 11px; font-weight: 700; color: #030910; background: linear-gradient(135deg,#67e8f9,#6ee7b7); padding: 3px 9px; border-radius: 20px; }
+    .wt-tag { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; }
+    .wt-name { font-size: 17px; font-weight: 700; color: #f1f5f9; letter-spacing: -0.3px; margin-bottom: 8px; }
+    .wt-desc { font-size: 13.5px; color: #8b98ad; line-height: 1.6; margin-bottom: 16px; }
+    .wt-link { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+    .work-controls { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
+    .work-btn {
+      width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+      color: #cbd5e1; background: rgba(255,255,255,0.04); border: 1px solid rgba(103,232,249,0.2); transition: background .2s, color .2s;
+    }
+    .work-btn:hover { background: rgba(103,232,249,0.12); color: #fff; }
+    .work-btn .ic-play { display: none; }
+    .work-btn[aria-pressed="true"] .ic-play { display: block; }
+    .work-btn[aria-pressed="true"] .ic-pause { display: none; }
+    @media (max-width: 640px) { .work-tile { flex-basis: 262px; padding: 20px; } }
     .footer-division { text-align: right; }
     @media (max-width: 640px) { .footer-division { text-align: left; } }
     .btn-primary svg, .btn-ghost svg { flex-shrink: 0; }
@@ -939,9 +971,9 @@
 <!-- ═══════════════════════════════════════
      RECENT WORK
 ═══════════════════════════════════════ -->
-<section id="work" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;">
-    <div style="text-align:center; margin-bottom:40px;" class="fade-in">
+<section id="work" style="position:relative; padding:56px 0; z-index:1;">
+  <div style="max-width:1280px; margin:0 auto; padding:0 clamp(24px,6vw,80px);">
+    <div style="text-align:center; margin-bottom:36px;" class="fade-in">
       <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:20px;">
         <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Live and in use</span>
       </div>
@@ -949,45 +981,116 @@
         Recent <span class="grad-text">Work</span>
       </h2>
       <p style="font-size:16px; color:#8b98ad; max-width:560px; margin:0 auto; line-height:1.7;">
-        Real sites we have built and run — open them on your phone and see how they feel.
+        Real sites and apps we have built and run — tap any of them and see how they feel on your phone.
       </p>
     </div>
-    <div class="work-grid" style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:24px;">
-      <a href="https://arabexinternational.com/madinah-homestay/" target="_blank" rel="noopener" class="glass glass-hover work-card work-featured" style="padding:28px; display:flex; flex-direction:column; text-decoration:none;">
-        <span class="work-tag" style="color:#f9a8d4; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);">Hospitality · Client</span>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Madeena Home Stay</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:18px;">Booking site for a private homestay in Madinah — rooms, gallery, season rates, Google Maps, and a form that sends the booking straight to WhatsApp.</p>
-        <span style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#f9a8d4; margin-top:auto;">Visit site
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-      </a>
-      <a href="https://arabexinternational.com/studyinsaudi/" target="_blank" rel="noopener" class="glass glass-hover work-card" style="padding:28px; display:flex; flex-direction:column; text-decoration:none;">
-        <span class="work-tag" style="color:#67e8f9; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);">Education</span>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Study in Saudi</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:18px;">Guidance site for students applying to Saudi universities and scholarships — from choosing a course to a submission-ready application.</p>
-        <span style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#67e8f9; margin-top:auto;">Visit site
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-      </a>
-      <a href="https://arabexinternational.com/miqyas/" target="_blank" rel="noopener" class="glass glass-hover work-card" style="padding:28px; display:flex; flex-direction:column; text-decoration:none;">
-        <span class="work-tag" style="color:#a5b4fc; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);">Web app</span>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Miqyas by Arabex</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:18px;">A free Arabic translator assessment with 3,800+ verified questions, scored instantly in the browser.</p>
-        <span style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#a5b4fc; margin-top:auto;">Try it
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-      </a>
-      <a href="https://arabexinternational.com/certificate-translation/" target="_blank" rel="noopener" class="glass glass-hover work-card" style="padding:28px; display:flex; flex-direction:column; text-decoration:none;">
-        <span class="work-tag" style="color:#6ee7b7; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);">Service page</span>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Certificate Translation</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:18px;">A focused landing page that turns visitors into WhatsApp enquiries for certificate and document translation.</p>
-        <span style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#6ee7b7; margin-top:auto;">Visit page
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-      </a>
-      <a href="https://wa.me/917994514263?text=Assalamu%20alaikum%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20the%20Call%20to%20Allah%20fatwa%20archive." target="_blank" rel="noopener" class="glass glass-hover work-card" style="padding:28px; display:flex; flex-direction:column; text-decoration:none;">
-        <span class="work-tag" style="color:#fbbf24; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);">Da'wah</span>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Call to Allah Fatwa Archive</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:18px;">A searchable Malayalam fatwa archive built for the Call to Allah channel — years of WhatsApp content made easy to find.</p>
-        <span style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#fbbf24; margin-top:auto;">Ask us for a demo
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-      </a>
+  </div>
+  <div class="work-strip" aria-label="Recent work">
+    <div class="work-viewport" tabindex="0" aria-label="Recent work, scroll sideways for more">
+      <div class="work-track">
+        <a href="https://riwaya.blog/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/riwaya.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+            <span class="wt-new">New</span>
+          </span>
+          <span class="wt-tag" style="color:#67e8f9;">Blog · Da'wah</span>
+          <span class="wt-name">Riwaya</span>
+          <span class="wt-desc">Malayalam blog answering criticisms of the hadith, for Kulliyyathul Hadees, Jamia Al Hind — with fast search across every article.</span>
+          <span class="wt-link" style="color:#67e8f9;">Read the blog <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/madinah-homestay/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#f472b6,#a855f7);"><span style="font-size:26px; font-weight:800; color:#fff;">M</span></span></span>
+            
+          </span>
+          <span class="wt-tag" style="color:#f9a8d4;">Hospitality · Client</span>
+          <span class="wt-name">Madeena Home Stay</span>
+          <span class="wt-desc">Booking site for a private homestay in Madinah — rooms, gallery, season rates, Maps, and bookings straight to WhatsApp.</span>
+          <span class="wt-link" style="color:#f9a8d4;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/aliflaammeem/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/aliflaammeem.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+            <span class="wt-new">New</span>
+          </span>
+          <span class="wt-tag" style="color:#7dd3fc;">Education</span>
+          <span class="wt-name">Alif Laam Meem Academy</span>
+          <span class="wt-desc">Portal for an Islamic studies academy — every class series gets its own study page with notes, PDFs and quizzes.</span>
+          <span class="wt-link" style="color:#7dd3fc;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/miqyas/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/miqyas.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+            
+          </span>
+          <span class="wt-tag" style="color:#a5b4fc;">Web app</span>
+          <span class="wt-name">Miqyas by Arabex</span>
+          <span class="wt-desc">A free Arabic translator assessment with 3,800+ verified questions, scored instantly in the browser.</span>
+          <span class="wt-link" style="color:#a5b4fc;">Try it <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/islamic-quiz/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/islamic-quiz.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+            <span class="wt-new">New</span>
+          </span>
+          <span class="wt-tag" style="color:#fcd34d;">Learning app</span>
+          <span class="wt-name">Abu Bakr (RA) Class Quiz</span>
+          <span class="wt-desc">Quiz, flashcards and class notes for a weekly class series — installs on the phone like an app.</span>
+          <span class="wt-link" style="color:#fcd34d;">Play the quiz <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/miqyas-live/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/miqyas.png" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="wt-live" aria-hidden="true">LIVE</span></span>
+            <span class="wt-new">New</span>
+          </span>
+          <span class="wt-tag" style="color:#fca5a5;">Live quiz</span>
+          <span class="wt-name">Miqyas Live</span>
+          <span class="wt-desc">Kahoot-style live Arabic ⇄ English translation quizzes — players join from their phones with a game PIN.</span>
+          <span class="wt-link" style="color:#fca5a5;">Join a game <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/studyinsaudi/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><img src="assets/work/studyinsaudi.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+            
+          </span>
+          <span class="wt-tag" style="color:#67e8f9;">Education</span>
+          <span class="wt-name">Study in Saudi</span>
+          <span class="wt-desc">Guidance for students applying to Saudi universities and scholarships — from choosing a course to a ready application.</span>
+          <span class="wt-link" style="color:#67e8f9;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://arabexinternational.com/certificate-translation/" target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#10b981,#0e7490);"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span></span>
+            
+          </span>
+          <span class="wt-tag" style="color:#6ee7b7;">Service page</span>
+          <span class="wt-name">Certificate Translation</span>
+          <span class="wt-desc">A focused landing page that turns visitors into WhatsApp enquiries for certificate and document translation.</span>
+          <span class="wt-link" style="color:#6ee7b7;">Visit page <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+        <a href="https://wa.me/917994514263?text=Assalamu%20alaikum%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20the%20Call%20to%20Allah%20fatwa%20archive." target="_blank" rel="noopener" class="work-tile">
+          <span class="wt-top">
+            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#f59e0b,#b45309);"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/><path d="M4 19.5A2.5 2.5 0 006.5 22H20v-5"/><circle cx="12" cy="9.5" r="2.6"/><path d="M14 11.5l2 2"/></svg></span></span>
+            
+          </span>
+          <span class="wt-tag" style="color:#fbbf24;">Da'wah</span>
+          <span class="wt-name">Call to Allah Fatwa Archive</span>
+          <span class="wt-desc">A searchable Malayalam fatwa archive for the Call to Allah channel — years of WhatsApp content made easy to find.</span>
+          <span class="wt-link" style="color:#fbbf24;">Ask us for a demo <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
+        </a>
+      </div>
+    </div>
+    <div class="work-controls">
+      <button type="button" class="work-btn" data-work-dir="-1" aria-label="Previous work">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button type="button" class="work-btn" data-work-pause aria-label="Pause moving strip" aria-pressed="false">
+        <svg class="ic-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+        <svg class="ic-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button type="button" class="work-btn" data-work-dir="1" aria-label="Next work">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
     </div>
   </div>
 </section>
@@ -1420,6 +1523,53 @@ document.addEventListener('DOMContentLoaded', function () {
     let saved = null;
     try { saved = localStorage.getItem('arabexTechLang'); } catch (e) {}
     setLang(saved === 'ml' ? 'ml' : 'en');
+
+    // Recent work strip: drifts sideways, loops, pauses on hover/touch/focus, swipeable
+    (function () {
+      const vp = document.querySelector('.work-viewport');
+      const track = vp && vp.querySelector('.work-track');
+      if (!vp || !track) return;
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const originals = Array.from(track.children);
+      originals.forEach(el => {
+        const c = el.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true'); c.setAttribute('tabindex', '-1');
+        track.appendChild(c);
+      });
+      const half = () => track.scrollWidth / 2;
+      const step = () => (originals[0].getBoundingClientRect().width + 18);
+      let paused = reduce, hold = false, resumeAt = 0, last = 0, acc = 0;
+      const pauseBtn = document.querySelector('[data-work-pause]');
+      const setPaused = (p) => { paused = p; if (pauseBtn) pauseBtn.setAttribute('aria-pressed', String(p)); if (pauseBtn) pauseBtn.setAttribute('aria-label', p ? 'Play moving strip' : 'Pause moving strip'); };
+      setPaused(paused);
+      const wrap = () => {
+        const h = half();
+        if (vp.scrollLeft >= h) vp.scrollLeft -= h;
+        else if (vp.scrollLeft <= 0) vp.scrollLeft += h;
+      };
+      const nudge = () => { resumeAt = performance.now() + 3000; };
+      vp.addEventListener('mouseenter', () => { hold = true; });
+      vp.addEventListener('mouseleave', () => { hold = false; });
+      vp.addEventListener('focusin', () => { hold = true; });
+      vp.addEventListener('focusout', () => { hold = false; });
+      ['pointerdown', 'touchstart', 'wheel'].forEach(ev => vp.addEventListener(ev, nudge, { passive: true }));
+      vp.addEventListener('scroll', () => { if (performance.now() < resumeAt) wrap(); }, { passive: true });
+      document.querySelectorAll('[data-work-dir]').forEach(btn => btn.addEventListener('click', () => {
+        nudge(); wrap();
+        vp.scrollBy({ left: Number(btn.dataset.workDir) * step(), behavior: reduce ? 'auto' : 'smooth' });
+      }));
+      if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!paused));
+      vp.scrollLeft = 1;
+      const tick = (t) => {
+        const dt = last ? Math.min(t - last, 50) : 16; last = t;
+        if (!paused && !hold && t >= resumeAt && !document.hidden) {
+          acc += dt * 0.035;
+          if (acc >= 1) { const px = Math.floor(acc); acc -= px; vp.scrollLeft += px; wrap(); }
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    })();
 
     // Click-to-expand service cards
     document.querySelectorAll('.svc-detail').forEach(detail => {
