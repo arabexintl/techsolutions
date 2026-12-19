@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arabex Tech Solutions — Let customers find your business</title>
 <meta name="description" content="Simple, affordable websites, Google Maps and WhatsApp setup for small businesses around the world. You talk, we build. From ₹4,999, ready in 48 hours.">
-<meta name="theme-color" content="#070d18">
+<meta name="theme-color" content="#f6f9fc">
 <link rel="canonical" href="https://arabexinternational.com/techsolutions/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -186,6 +186,49 @@
     .btn-start, .btn-wa { width: 100%; }
     .chip { font-size: 15px; padding: 10px 15px; }
   }
+
+  /* ── Light theme (welcome page only) ── */
+  body { background: #f6f9fc; color: #1e293b; }
+  .bg-glow { background:
+      radial-gradient(ellipse 60% 45% at 10% 0%, rgba(6,182,212,0.13), transparent 70%),
+      radial-gradient(ellipse 50% 40% at 95% 25%, rgba(16,185,129,0.11), transparent 70%),
+      radial-gradient(ellipse 60% 50% at 50% 100%, rgba(99,102,241,0.07), transparent 70%); }
+  .grad-text { background: linear-gradient(135deg, #0891b2 0%, #059669 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header { background: rgba(255,255,255,0.86); border-bottom: 1px solid #e2e8f0; }
+  .lang-toggle { border-color: #cbd5e1; background: #fff; }
+  .lang-toggle button { color: #475569; }
+  .lang-toggle button[aria-pressed="true"] { background: #e0f2fe; color: #0f172a; }
+  .btn-start { color: #fff; background: linear-gradient(135deg, #0891b2, #059669); box-shadow: 0 10px 26px rgba(5,150,105,0.25); }
+  .btn-start:hover { box-shadow: 0 14px 34px rgba(5,150,105,0.35); }
+  .btn-wa { color: #065f46; border-color: rgba(5,150,105,0.35); background: #ecfdf5; }
+  .btn-wa:hover { background: #d1fae5; }
+  .eyebrow { color: #047857; background: #ecfdf5; border-color: #a7f3d0; }
+  .eyebrow .dot { background: #10b981; box-shadow: 0 0 8px rgba(16,185,129,0.6); }
+  h1, h2, .turn { color: #0f172a; }
+  .lead { color: #475569; }
+  .lead strong { color: #0f172a; }
+  .reassure, .phone-note { color: #475569; }
+  .reassure svg { stroke: #059669; }
+  .phone { box-shadow: 0 30px 60px rgba(15,23,42,0.22), 0 0 0 1px rgba(15,23,42,0.08); }
+  .kicker { color: #0e7490; }
+  .pain { background: #fff; border-color: #fecaca; box-shadow: 0 4px 16px rgba(15,23,42,0.05); }
+  .pain-ic { background: #fef2f2; color: #dc2626; }
+  .pain p { color: #1e293b; }
+  .pain small { color: #64748b; }
+  .gain { background: #fff; border-color: #d1fae5; box-shadow: 0 4px 16px rgba(15,23,42,0.05); }
+  .gain:hover { border-color: #6ee7b7; }
+  .gain h3 { color: #0f172a; }
+  .gain p { color: #475569; }
+  .gains .gain:nth-child(1) .gain-ic { background: #ecfeff !important; color: #0891b2 !important; }
+  .gains .gain:nth-child(2) .gain-ic { background: #eef2ff !important; color: #4f46e5 !important; }
+  .gains .gain:nth-child(3) .gain-ic { background: #f0fdf4 !important; color: #16a34a !important; }
+  .gains .gain:nth-child(4) .gain-ic { background: #fffbeb !important; color: #d97706 !important; }
+  .final { background: linear-gradient(135deg, #ecfeff, #ecfdf5); border-color: #99f6e4; }
+  .final p { color: #475569; }
+  footer { border-top-color: #e2e8f0; }
+  .foot { color: #64748b; }
+  .foot a { color: #0f172a; }
+  a:focus-visible, button:focus-visible { outline-color: #0891b2; }
 </style>
 </head>
 <body>
@@ -193,7 +236,7 @@
 
 <header>
   <div class="wrap bar">
-    <a href="./" aria-label="Arabex Tech Solutions home"><img src="assets/logo-white.png" alt="Arabex Tech Solutions" width="140" height="32"></a>
+    <a href="./" aria-label="Arabex Tech Solutions home"><img src="assets/logo-color.png" alt="Arabex Tech Solutions" width="138" height="32"></a>
     <div class="bar-right">
       <div class="lang-toggle" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
