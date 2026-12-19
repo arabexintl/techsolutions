@@ -182,7 +182,9 @@
     .pains, .gains, .steps { grid-template-columns: 1fr; }
     .bar img { height: 26px; }
     .bar .btn-small .t { display: none; }
-    .bar .btn-small { padding: 10px 12px; }
+    .bar .btn-small .t-short { display: inline; }
+    .bar .btn-small { padding: 10px 13px; gap: 6px; }
+    .reassure { padding-right: 72px; }
     .btn-start, .btn-wa { width: 100%; }
     .chip { font-size: 15px; padding: 10px 15px; }
   }
@@ -229,6 +231,11 @@
   .foot { color: #64748b; }
   .foot a { color: #0f172a; }
   a:focus-visible, button:focus-visible { outline-color: #0891b2; }
+  .nowrap { white-space: nowrap; }
+  h1 { font-size: clamp(32px, 4vw, 46px); }
+  @media (min-width: 700px) { h1 .l1 { white-space: nowrap; } }
+  .t-short { display: none; }
+  .btn-start { background: linear-gradient(135deg, #0e7490, #047857); }
 </style>
 </head>
 <body>
@@ -244,6 +251,7 @@
       </div>
       <a href="start.html" class="btn btn-start btn-small" aria-label="Let's start">
         <span class="t"><span data-lang="en">Let's start</span><span data-lang="ml" lang="ml">നമുക്ക് ആരംഭിക്കാം</span></span>
+        <span class="t-short"><span data-lang="en">Start</span><span data-lang="ml" lang="ml">തുടങ്ങാം</span></span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </div>
@@ -259,8 +267,8 @@
         <span data-lang="en">For shop owners and small businesses</span>
         <span data-lang="ml" lang="ml">കടയുടമകൾക്കും ചെറുകിട ബിസിനസുകാർക്കും</span>
       </div>
-      <h1 data-lang="en">Right now, someone is searching for <span class="grad-text">what you sell.</span> Will they find you?</h1>
-      <h1 data-lang="ml" lang="ml">ഈ നിമിഷം ആരോ ഒരാൾ, നിങ്ങൾ വിൽക്കുന്നത് ഫോണിൽ <span class="grad-text">തിരയുന്നുണ്ട്.</span> അവർ നിങ്ങളെ കണ്ടെത്തുമോ?</h1>
+      <h1 data-lang="en"><span class="l1">Someone is searching for</span><br><span class="grad-text nowrap">what you sell.</span><br>Will they find you?</h1>
+      <h1 data-lang="ml" lang="ml">ആരോ ഒരാൾ ഫോണിൽ തിരയുന്നുണ്ട്,<br><span class="grad-text nowrap">നിങ്ങൾ വിൽക്കുന്നത്.</span><br>അവർ നിങ്ങളെ കണ്ടെത്തുമോ?</h1>
       <p class="lead" data-lang="en">If they can't find you on their phone, they go to someone else — every single day. <strong>We put your business where customers can see it, trust it, and message you in one tap.</strong> Simple, affordable, and explained in your language.</p>
       <p class="lead" data-lang="ml" lang="ml">ഫോണിൽ നിങ്ങളെ കണ്ടില്ലെങ്കിൽ അവർ മറ്റൊരാളുടെ അടുത്തേക്ക് പോകും — എല്ലാ ദിവസവും. <strong>കസ്റ്റമർമാർക്ക് നിങ്ങളെ കാണാനും വിശ്വസിക്കാനും ഒറ്റ ടാപ്പിൽ മെസേജ് അയക്കാനും പറ്റുന്നിടത്ത് ഞങ്ങൾ നിങ്ങളുടെ ബിസിനസിനെ എത്തിക്കും.</strong> ലളിതമായി, കുറഞ്ഞ ചെലവിൽ, നിങ്ങൾക്ക് മനസ്സിലാകുന്ന ഭാഷയിൽ.</p>
       <div class="cta-row">
@@ -287,17 +295,17 @@
           <span class="typed">bakery near me</span>
         </div>
         <div class="result you">
-          <div class="r-name">Your Shop Name <span class="r-badge">YOU</span></div>
-          <div class="r-meta"><span class="r-stars">★★★★★</span> · Open now · 0.4 km</div>
-          <div class="r-actions"><span class="r-wa">WhatsApp</span><span class="r-map">Directions</span></div>
+          <div class="r-name"><span><span data-lang="en">Your Shop Name</span><span data-lang="ml" lang="ml">നിങ്ങളുടെ കട</span></span> <span class="r-badge"><span data-lang="en">YOU</span><span data-lang="ml" lang="ml">നിങ്ങൾ</span></span></div>
+          <div class="r-meta"><span class="r-stars">★★★★★</span> · <span data-lang="en">Open now</span><span data-lang="ml" lang="ml">ഇപ്പോൾ തുറന്നിരിക്കുന്നു</span> · 0.4 km</div>
+          <div class="r-actions"><span class="r-wa">WhatsApp</span><span class="r-map"><span data-lang="en">Directions</span><span data-lang="ml" lang="ml">വഴി കാണാം</span></span></div>
         </div>
         <div class="result dim">
-          <div class="r-name">Another shop</div>
+          <div class="r-name"><span data-lang="en">Another shop</span><span data-lang="ml" lang="ml">മറ്റൊരു കട</span></div>
           <div class="r-meta">★★★☆☆ · 1.8 km</div>
         </div>
         <div class="result dim">
-          <div class="r-name">Another shop</div>
-          <div class="r-meta">No photos · No timings</div>
+          <div class="r-name"><span data-lang="en">Another shop</span><span data-lang="ml" lang="ml">മറ്റൊരു കട</span></div>
+          <div class="r-meta"><span data-lang="en">No photos · No timings</span><span data-lang="ml" lang="ml">ഫോട്ടോ ഇല്ല · സമയം ഇല്ല</span></div>
         </div>
       </div>
       <p class="phone-note">
@@ -313,8 +321,8 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker"><span data-lang="en">Does this sound familiar?</span><span data-lang="ml" lang="ml">ഇതൊക്കെ നിങ്ങൾക്കും തോന്നിയിട്ടുണ്ടോ?</span></span>
-      <h2 data-lang="en">You work hard every day. <span class="grad-text">But are people seeing it?</span></h2>
-      <h2 data-lang="ml" lang="ml">എല്ലാ ദിവസവും നിങ്ങൾ കഠിനമായി അധ്വാനിക്കുന്നു. <span class="grad-text">പക്ഷേ ആളുകൾ അത് കാണുന്നുണ്ടോ?</span></h2>
+      <h2 data-lang="en">You work hard every day.<br><span class="grad-text">But are people seeing it?</span></h2>
+      <h2 data-lang="ml" lang="ml">എല്ലാ ദിവസവും നിങ്ങൾ കഠിനമായി അധ്വാനിക്കുന്നു.<br><span class="grad-text">പക്ഷേ ആളുകൾ അത് കാണുന്നുണ്ടോ?</span></h2>
     </div>
     <div class="pains">
       <div class="pain rv">
@@ -339,8 +347,8 @@
       </div>
     </div>
     <p class="turn rv">
-      <span data-lang="en">It doesn't have to be this way. <span class="grad-text">We can fix it — together.</span></span>
-      <span data-lang="ml" lang="ml">ഇനി ഇങ്ങനെ തുടരേണ്ടതില്ല. <span class="grad-text">നമുക്ക് ഒരുമിച്ച് ശരിയാക്കാം.</span></span>
+      <span data-lang="en">It doesn't have to be this way.<br><span class="grad-text">We can fix it — together.</span></span>
+      <span data-lang="ml" lang="ml">ഇനി ഇങ്ങനെ തുടരേണ്ടതില്ല.<br><span class="grad-text">നമുക്ക് ഒരുമിച്ച് ശരിയാക്കാം.</span></span>
     </p>
   </div>
 </section>
@@ -350,8 +358,8 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker"><span data-lang="en">What changes for you</span><span data-lang="ml" lang="ml">നിങ്ങൾക്ക് എന്ത് മാറ്റം വരും</span></span>
-      <h2 data-lang="en">Your business, <span class="grad-text">working for you</span> — even while you sleep</h2>
-      <h2 data-lang="ml" lang="ml">നിങ്ങൾ ഉറങ്ങുമ്പോഴും <span class="grad-text">നിങ്ങളുടെ ബിസിനസ് പ്രവർത്തിക്കും</span></h2>
+      <h2 data-lang="en">Your business, <span class="grad-text nowrap">working for you</span><br>even while you sleep</h2>
+      <h2 data-lang="ml" lang="ml">നിങ്ങൾ ഉറങ്ങുമ്പോഴും<br><span class="grad-text">നിങ്ങളുടെ ബിസിനസ് പ്രവർത്തിക്കും</span></h2>
     </div>
     <div class="gains">
       <div class="gain rv">
@@ -396,6 +404,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20want%20to%20grow%20my%20business%20online." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           <span data-lang="en">Ask on WhatsApp</span><span data-lang="ml" lang="ml">WhatsApp-ൽ ചോദിക്കാം</span>
         </a>
       </div>
