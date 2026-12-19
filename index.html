@@ -236,6 +236,24 @@
   @media (min-width: 700px) { h1 .l1 { white-space: nowrap; } }
   .t-short { display: none; }
   .btn-start { background: linear-gradient(135deg, #0e7490, #047857); }
+  .hero-hl {
+    position: relative; display: inline-block; font-size: 1.18em; line-height: 1.05; padding-bottom: 8px; margin: 4px 0 2px;
+    background: linear-gradient(90deg, #0891b2 0%, #059669 40%, #4f46e5 75%, #0891b2 100%);
+    background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+    animation: hlShift 7s ease-in-out infinite;
+  }
+  .hero-hl::after {
+    content: ""; position: absolute; left: 2px; right: 2px; bottom: 0; height: 7px; border-radius: 7px;
+    background: linear-gradient(90deg, #22d3ee, #34d399, #818cf8); opacity: .85;
+    box-shadow: 0 4px 14px rgba(16,185,129,0.35);
+    transform-origin: left center; transform: scaleX(0);
+    animation: hlLine 1.1s cubic-bezier(.2,.8,.2,1) .5s forwards;
+  }
+  @keyframes hlShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  @keyframes hlLine { to { transform: scaleX(1); } }
+  @media (min-width: 420px) { .hero-hl { white-space: nowrap; } }
+  @media (prefers-reduced-motion: reduce) { .hero-hl { animation: none; } .hero-hl::after { animation: none; transform: scaleX(1); } }
 </style>
 </head>
 <body>
@@ -267,8 +285,8 @@
         <span data-lang="en">For shop owners and small businesses</span>
         <span data-lang="ml" lang="ml">കടയുടമകൾക്കും ചെറുകിട ബിസിനസുകാർക്കും</span>
       </div>
-      <h1 data-lang="en"><span class="l1">Someone is searching for</span><br><span class="grad-text nowrap">what you sell.</span><br>Will they find you?</h1>
-      <h1 data-lang="ml" lang="ml">ആരോ ഒരാൾ ഫോണിൽ തിരയുന്നുണ്ട്,<br><span class="grad-text nowrap">നിങ്ങൾ വിൽക്കുന്നത്.</span><br>അവർ നിങ്ങളെ കണ്ടെത്തുമോ?</h1>
+      <h1 data-lang="en"><span class="l1">Someone is searching for</span><br><span class="hero-hl">what you sell.</span><br>Will they find you?</h1>
+      <h1 data-lang="ml" lang="ml">ആരോ ഒരാൾ ഫോണിൽ തിരയുന്നുണ്ട്,<br><span class="hero-hl">നിങ്ങൾ വിൽക്കുന്നത്.</span><br>അവർ നിങ്ങളെ കണ്ടെത്തുമോ?</h1>
       <p class="lead" data-lang="en">If they can't find you on their phone, they go to someone else — every single day. <strong>We put your business where customers can see it, trust it, and message you in one tap.</strong> Simple, affordable, and explained in your language.</p>
       <p class="lead" data-lang="ml" lang="ml">ഫോണിൽ നിങ്ങളെ കണ്ടില്ലെങ്കിൽ അവർ മറ്റൊരാളുടെ അടുത്തേക്ക് പോകും — എല്ലാ ദിവസവും. <strong>കസ്റ്റമർമാർക്ക് നിങ്ങളെ കാണാനും വിശ്വസിക്കാനും ഒറ്റ ടാപ്പിൽ മെസേജ് അയക്കാനും പറ്റുന്നിടത്ത് ഞങ്ങൾ നിങ്ങളുടെ ബിസിനസിനെ എത്തിക്കും.</strong> ലളിതമായി, കുറഞ്ഞ ചെലവിൽ, നിങ്ങൾക്ക് മനസ്സിലാകുന്ന ഭാഷയിൽ.</p>
       <div class="cta-row">
