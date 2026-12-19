@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arabex Tech Solutions — Websites, WhatsApp &amp; AI for Growing Businesses</title>
-<meta name="description" content="Affordable business websites, WhatsApp click-to-chat, Google Maps and practical AI automation for growing businesses around the world. Pages from ₹4,999, ready in 48 hours.">
+<title>Arabex Tech Solutions — Let customers find your business</title>
+<meta name="description" content="Simple, affordable websites, Google Maps and WhatsApp setup for small businesses around the world. You talk, we build. From ₹4,999, ready in 48 hours.">
 <meta name="theme-color" content="#070d18">
 <link rel="canonical" href="https://arabexinternational.com/techsolutions/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -18,1561 +18,456 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      background-color: #070d18;
-      font-family: 'Sora', 'Noto Sans Malayalam', sans-serif;
-      color: #e2e8f0;
-      overflow-x: hidden;
-    }
-    a { color: inherit; text-decoration: none; }
-    ::selection { background: rgba(103,232,249,0.25); }
-    ::-webkit-scrollbar { width: 5px; }
-    ::-webkit-scrollbar-track { background: #070d18; }
-    ::-webkit-scrollbar-thumb { background: #1e3a5f; border-radius: 99px; }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Sora', 'Noto Sans Malayalam', sans-serif;
+    background: #070d18; color: #e2e8f0; line-height: 1.6; overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
 
-    /* Glows */
-    .glow-cyan { box-shadow: 0 0 80px rgba(103,232,249,0.12), 0 0 160px rgba(103,232,249,0.05); }
-    .glow-emerald { box-shadow: 0 0 80px rgba(110,231,183,0.10), 0 0 160px rgba(110,231,183,0.04); }
-    .text-glow-cyan { text-shadow: 0 0 40px rgba(103,232,249,0.5); }
+  /* Language toggle */
+  html[lang="ml"] [data-lang="en"] { display: none !important; }
+  html:not([lang="ml"]) [data-lang="ml"] { display: none !important; }
+  html[lang="ml"] h1, html[lang="ml"] h2, html[lang="ml"] h3 { letter-spacing: 0 !important; line-height: 1.35 !important; }
 
-    /* Ambient orbs */
-    .orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(120px);
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.35;
-    }
-    .orb-1 { width: 600px; height: 600px; background: radial-gradient(circle, #0e4d6e 0%, transparent 70%); top: -200px; left: -100px; }
-    .orb-2 { width: 500px; height: 500px; background: radial-gradient(circle, #0a3d2e 0%, transparent 70%); top: 300px; right: -150px; }
-    .orb-3 { width: 400px; height: 400px; background: radial-gradient(circle, #0d2a52 0%, transparent 70%); bottom: 200px; left: 30%; }
+  .bg-glow { position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background:
+      radial-gradient(ellipse 60% 45% at 15% 0%, rgba(6,182,212,0.16), transparent 70%),
+      radial-gradient(ellipse 50% 40% at 95% 30%, rgba(16,185,129,0.12), transparent 70%),
+      radial-gradient(ellipse 60% 50% at 50% 100%, rgba(99,102,241,0.10), transparent 70%);
+  }
+  .wrap { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
+  section { position: relative; z-index: 1; padding: 64px 0; }
 
-    /* Glass card */
-    .glass {
-      background: rgba(255,255,255,0.03);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(34,211,238,0.12);
-      border-radius: 20px;
-    }
-    .glass-hover {
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-    }
-    .glass-hover:hover {
-      transform: translateY(-6px);
-      border-color: rgba(103,232,249,0.35);
-      box-shadow: 0 20px 60px rgba(103,232,249,0.1);
-    }
+  .grad-text { background: linear-gradient(135deg, #67e8f9 0%, #6ee7b7 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-    /* Gradient text */
-    .grad-text {
-      background: linear-gradient(135deg, #67e8f9 0%, #6ee7b7 50%, #a5b4fc 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .grad-text-alt {
-      background: linear-gradient(135deg, #6ee7b7 0%, #67e8f9 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+  /* Header */
+  header { position: sticky; top: 0; z-index: 50; background: rgba(7,13,24,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(103,232,249,0.08); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 68px; }
+  .bar img { height: 32px; width: auto; }
+  .bar-right { display: flex; align-items: center; gap: 10px; }
+  .lang-toggle { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid rgba(103,232,249,0.22); border-radius: 10px; background: rgba(255,255,255,0.03); }
+  .lang-toggle button { background: none; border: none; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; color: #8b98ad; padding: 6px 11px; border-radius: 7px; min-height: 34px; }
+  .lang-toggle button[aria-pressed="true"] { background: rgba(103,232,249,0.16); color: #f1f5f9; }
 
-    /* Buttons */
-    .btn-primary {
-      background: linear-gradient(135deg, #06b6d4, #10b981);
-      color: #030910;
-      font-weight: 700;
-      border-radius: 12px;
-      padding: 14px 32px;
-      font-size: 15px;
-      letter-spacing: 0.01em;
-      transition: all 0.25s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .btn-primary::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
-      opacity: 0;
-      transition: opacity 0.25s;
-    }
-    .btn-primary:hover::after { opacity: 1; }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(6,182,212,0.4); }
-    .btn-primary:active { transform: translateY(0); }
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 700; border-radius: 14px; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; cursor: pointer; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-start { background: linear-gradient(135deg, #06b6d4, #10b981); color: #03110f; padding: 16px 30px; font-size: 17px; box-shadow: 0 10px 30px rgba(16,185,129,0.28); }
+  .btn-start:hover { box-shadow: 0 14px 38px rgba(16,185,129,0.42); }
+  .btn-start svg { transition: transform .2s ease; }
+  .btn-start:hover svg { transform: translateX(4px); }
+  .btn-wa { color: #e2e8f0; border: 1px solid rgba(110,231,183,0.35); padding: 15px 24px; font-size: 16px; background: rgba(16,185,129,0.06); }
+  .btn-wa:hover { background: rgba(16,185,129,0.14); }
+  .btn-small { padding: 10px 18px; font-size: 14px; border-radius: 11px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
 
-    .btn-ghost {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(103,232,249,0.2);
-      color: #67e8f9;
-      font-weight: 600;
-      border-radius: 12px;
-      padding: 13px 28px;
-      font-size: 15px;
-      transition: all 0.25s ease;
-    }
-    .btn-ghost:hover {
-      background: rgba(103,232,249,0.08);
-      border-color: rgba(103,232,249,0.5);
-      transform: translateY(-2px);
-    }
+  /* Hero */
+  .hero { padding: 56px 0 72px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #6ee7b7; background: rgba(110,231,183,0.08); border: 1px solid rgba(110,231,183,0.25); border-radius: 40px; padding: 7px 16px; margin-bottom: 24px; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: #6ee7b7; box-shadow: 0 0 10px #6ee7b7; animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  h1 { font-size: clamp(34px, 5vw, 60px); font-weight: 800; line-height: 1.08; letter-spacing: -1.5px; color: #f8fafc; margin-bottom: 22px; }
+  html[lang="ml"] h1 { font-size: clamp(28px, 3.8vw, 46px); }
+  .lead { font-size: clamp(17px, 1.6vw, 20px); color: #a8b3c7; max-width: 580px; margin-bottom: 34px; line-height: 1.7; }
+  .lead strong { color: #f1f5f9; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .reassure { margin-top: 22px; font-size: 15px; color: #8b98ad; display: flex; align-items: center; gap: 8px; }
 
-    /* Nav */
-    .nav-link {
-      font-size: 14px;
-      font-weight: 500;
-      color: #94a3b8;
-      transition: color 0.2s;
-      position: relative;
-    }
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      bottom: -4px;
-      left: 0;
-      width: 0;
-      height: 1.5px;
-      background: linear-gradient(90deg, #67e8f9, #6ee7b7);
-      transition: width 0.25s ease;
-    }
-    .nav-link:hover { color: #e2e8f0; }
-    .nav-link:hover::after { width: 100%; }
+  /* Phone illustration */
+  .phone { width: 300px; max-width: 100%; margin: 0 auto; background: #0b1424; border: 10px solid #1c2638; border-radius: 40px; padding: 18px 14px 22px; box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 1px rgba(103,232,249,0.15); position: relative; }
+  .phone::before { content: ""; position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 80px; height: 6px; border-radius: 4px; background: #1c2638; }
+  .search { display: flex; align-items: center; gap: 8px; background: #f1f5f9; color: #334155; border-radius: 22px; padding: 10px 14px; font-size: 13px; margin: 10px 0 14px; }
+  .search .typed::after { content: "|"; animation: blink 1s steps(1) infinite; color: #0ea5e9; margin-left: 1px; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .result { border-radius: 14px; padding: 12px; margin-bottom: 10px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.06); }
+  .result.you { background: linear-gradient(135deg, rgba(6,182,212,0.16), rgba(16,185,129,0.12)); border: 1px solid rgba(110,231,183,0.5); box-shadow: 0 0 24px rgba(16,185,129,0.18); }
+  .r-name { font-size: 14px; font-weight: 700; color: #f1f5f9; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .r-badge { font-size: 10px; font-weight: 800; color: #03110f; background: #6ee7b7; border-radius: 6px; padding: 2px 6px; }
+  .r-meta { font-size: 11.5px; color: #8b98ad; margin: 3px 0 9px; }
+  .r-stars { color: #fbbf24; }
+  .r-actions { display: flex; gap: 6px; }
+  .r-actions span { font-size: 11px; font-weight: 700; padding: 6px 10px; border-radius: 8px; }
+  .r-wa { background: #25d366; color: #03110f; }
+  .r-map { border: 1px solid rgba(165,180,252,0.4); color: #c7d2fe; }
+  .result.dim { opacity: .45; }
+  .result.dim .r-meta { margin-bottom: 0; }
+  .phone-note { text-align: center; font-size: 13px; color: #8b98ad; margin-top: 16px; }
 
-    /* Sticky nav */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      transition: background 0.4s, border-color 0.4s, backdrop-filter 0.4s;
-    }
-    .navbar.scrolled {
-      background: rgba(7,13,24,0.85);
-      backdrop-filter: blur(24px);
-      border-bottom: 1px solid rgba(103,232,249,0.08);
-    }
+  /* Section headings */
+  .sec-head { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+  .kicker { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #67e8f9; margin-bottom: 14px; }
+  html[lang="ml"] .kicker { letter-spacing: 0; text-transform: none; font-size: 15px; }
+  h2 { font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; letter-spacing: -1px; color: #f8fafc; line-height: 1.15; margin-bottom: 14px; }
+  html[lang="ml"] h2 { font-size: clamp(25px, 3vw, 36px); }
+  .sec-sub { font-size: 17px; color: #8b98ad; line-height: 1.7; }
 
-    /* Pricing highlight */
-    .pricing-popular {
-      border-color: rgba(103,232,249,0.4) !important;
-      box-shadow: 0 0 60px rgba(103,232,249,0.12);
-    }
+  /* Pain cards */
+  .pains { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .pain { display: flex; gap: 16px; align-items: flex-start; padding: 24px; border-radius: 18px; background: rgba(255,255,255,0.03); border: 1px solid rgba(248,113,113,0.16); }
+  .pain-ic { flex-shrink: 0; width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; background: rgba(248,113,113,0.1); color: #fca5a5; }
+  .pain p { font-size: 17px; color: #e2e8f0; line-height: 1.55; font-weight: 500; }
+  .pain small { display: block; font-size: 14.5px; color: #8b98ad; margin-top: 6px; font-weight: 400; }
+  .turn { text-align: center; margin-top: 40px; font-size: clamp(20px, 2.4vw, 28px); font-weight: 700; color: #f1f5f9; }
 
-    /* FAQ */
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1), opacity 0.3s;
-      opacity: 0;
-    }
-    .faq-answer.open {
-      max-height: 400px;
-      opacity: 1;
-    }
-    .faq-icon { transition: transform 0.3s ease; }
-    .faq-icon.open { transform: rotate(45deg); }
+  /* Outcome cards */
+  .gains { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .gain { padding: 26px 22px; border-radius: 18px; background: rgba(255,255,255,0.03); border: 1px solid rgba(110,231,183,0.16); transition: transform .25s, border-color .25s; }
+  .gain:hover { transform: translateY(-4px); border-color: rgba(110,231,183,0.4); }
+  .gain-ic { width: 54px; height: 54px; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .gain h3 { font-size: 19px; font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
+  .gain p { font-size: 15px; color: #8b98ad; line-height: 1.65; }
 
-    /* Grid lines bg */
-    .grid-bg {
-      background-image:
-        linear-gradient(rgba(103,232,249,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(103,232,249,0.04) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
+  /* Who */
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 900px; margin: 0 auto; }
+  .chip { display: inline-flex; align-items: center; gap: 9px; font-size: 16px; font-weight: 600; color: #e2e8f0; padding: 12px 18px; border-radius: 40px; background: rgba(255,255,255,0.04); border: 1px solid rgba(103,232,249,0.16); }
+  .chip span { font-size: 20px; line-height: 1; }
 
-    /* Browser mockup */
-    .browser-bar { background: rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.06); }
-    .dot { width: 10px; height: 10px; border-radius: 50%; }
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; counter-reset: s; }
+  .step { padding: 28px 24px; border-radius: 18px; background: rgba(255,255,255,0.03); border: 1px solid rgba(103,232,249,0.14); position: relative; }
+  .step-n { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; color: #03110f; background: linear-gradient(135deg, #67e8f9, #6ee7b7); margin-bottom: 18px; }
+  .step h3 { font-size: 19px; font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
+  .step p { font-size: 15px; color: #8b98ad; line-height: 1.65; }
+  .easy { margin: 32px auto 0; max-width: 760px; text-align: center; padding: 22px 26px; border-radius: 16px; background: rgba(103,232,249,0.06); border: 1px dashed rgba(103,232,249,0.35); font-size: 18px; color: #e2e8f0; font-weight: 500; }
 
-    /* Stat badges */
-    .stat-badge {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 40px;
-      padding: 6px 16px;
-      font-size: 13px;
-      font-weight: 500;
-      color: #94a3b8;
-      white-space: nowrap;
-    }
+  /* Promise strip */
+  .promise { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .prom { text-align: center; padding: 22px 14px; border-radius: 16px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); }
+  .prom b { display: block; font-size: 24px; font-weight: 800; color: #f8fafc; margin-bottom: 4px; }
+  html[lang="ml"] .prom b { font-size: 20px; }
+  .prom span { font-size: 14px; color: #8b98ad; }
 
-    /* Step connector */
-    .step-line {
-      position: absolute;
-      top: 32px;
-      left: calc(50% + 40px);
-      right: calc(-50% + 40px);
-      height: 1px;
-      background: linear-gradient(90deg, rgba(103,232,249,0.3), rgba(110,231,183,0.3));
-    }
+  /* Built-by-us row */
+  .built { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+  .built a { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; padding: 8px 14px 8px 8px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); font-size: 14px; font-weight: 600; color: #cbd5e1; transition: border-color .2s; }
+  .built a:hover { border-color: rgba(103,232,249,0.4); }
+  .built img, .built .ph { width: 34px; height: 34px; border-radius: 9px; }
+  .built .ph { display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; background: linear-gradient(135deg,#f472b6,#a855f7); }
 
-    /* Floating WA */
-    .wa-float {
-      position: fixed;
-      bottom: 28px;
-      right: 28px;
-      z-index: 200;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #25d366, #128c7e);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 30px rgba(37,211,102,0.4);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      cursor: pointer;
-    }
-    .wa-float:hover { transform: scale(1.1); box-shadow: 0 12px 40px rgba(37,211,102,0.6); }
-    .wa-pulse {
-      position: absolute;
-      inset: -6px;
-      border-radius: 50%;
-      border: 2px solid rgba(37,211,102,0.5);
-      animation: pulse 2s ease-out infinite;
-    }
-    @keyframes pulse {
-      0% { transform: scale(1); opacity: 0.8; }
-      100% { transform: scale(1.5); opacity: 0; }
-    }
+  /* Final */
+  .final { text-align: center; padding: 56px clamp(22px, 5vw, 56px); border-radius: 28px; background: linear-gradient(135deg, rgba(6,182,212,0.12), rgba(16,185,129,0.10)); border: 1px solid rgba(110,231,183,0.28); }
+  .final h2 { margin-bottom: 16px; }
+  .final p { font-size: 18px; color: #a8b3c7; max-width: 620px; margin: 0 auto 32px; line-height: 1.7; }
+  .final .cta-row { justify-content: center; }
 
-    /* Section fade-in */
-    .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
+  footer { position: relative; z-index: 1; border-top: 1px solid rgba(255,255,255,0.06); padding: 28px 0 36px; margin-top: 40px; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: #8592a8; }
+  .foot a { color: #cbd5e1; font-weight: 600; text-decoration: none; }
 
-    /* Mobile menu */
-    .mobile-menu {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s ease;
-      background: rgba(7,13,24,0.97);
-      border-top: 1px solid rgba(103,232,249,0.08);
-    }
-    .mobile-menu.open { max-height: 400px; }
+  .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25d366; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 28px rgba(37,211,102,0.45); transition: transform .2s; }
+  .wa-float:hover { transform: scale(1.08); }
 
-    /* Gradient border wrapper */
-    .grad-border-wrap {
-      position: relative;
-      border-radius: 22px;
-      padding: 1px;
-      background: linear-gradient(135deg, rgba(103,232,249,0.3), rgba(110,231,183,0.15), rgba(165,180,252,0.1));
-    }
-    .grad-border-inner {
-      background: #0a1628;
-      border-radius: 21px;
-      overflow: hidden;
-    }
+  /* Reveal */
+  .rv { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .rv.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } .eyebrow .dot, .search .typed::after { animation: none; } html { scroll-behavior: auto; } }
 
-    /* Checklist */
-    .check-item::before {
-      content: '✓';
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      background: rgba(110,231,183,0.12);
-      border: 1px solid rgba(110,231,183,0.3);
-      border-radius: 6px;
-      font-size: 11px;
-      color: #6ee7b7;
-      font-weight: 700;
-      flex-shrink: 0;
-      margin-right: 10px;
-    }
-    .cross-item::before {
-      content: '✕';
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      background: rgba(100,116,139,0.08);
-      border: 1px solid rgba(100,116,139,0.2);
-      border-radius: 6px;
-      font-size: 10px;
-      color: #8592a8;
-      font-weight: 700;
-      flex-shrink: 0;
-      margin-right: 10px;
-    }
-    .check-item, .cross-item {
-      display: flex;
-      align-items: center;
-      font-size: 13.5px;
-      padding: 4px 0;
-    }
-
-    @media (max-width: 768px) {
-      .step-line { display: none; }
-    }
-
-    /* Click-to-expand service cards */
-    .svc-card { cursor: default; }
-    .svc-detail {
-      max-height: 0;
-      overflow: hidden;
-      opacity: 0;
-      margin-bottom: 0 !important;
-      transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1), opacity 0.3s ease, margin-bottom 0.3s ease;
-    }
-    .svc-card.open .svc-detail {
-      max-height: 320px;
-      opacity: 1;
-      margin-bottom: 24px !important;
-    }
-    .svc-link { display: none !important; }
-    .svc-card.open .svc-link { display: inline-flex !important; }
-    .svc-chevron {
-      transition: transform 0.3s ease;
-      flex-shrink: 0;
-      opacity: 0.55;
-    }
-    .svc-card.open .svc-chevron { transform: rotate(180deg); opacity: 1; }
-    .svc-head {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    /* Language toggle (EN / Malayalam) */
-    html[lang="ml"] [data-lang="en"] { display: none !important; }
-    html:not([lang="ml"]) [data-lang="ml"] { display: none !important; }
-    html[lang="ml"] h1, html[lang="ml"] h2 { letter-spacing: 0 !important; line-height: 1.3 !important; }
-    .lang-toggle {
-      display: inline-flex; align-items: center; gap: 2px; padding: 3px;
-      border: 1px solid rgba(103,232,249,0.2); border-radius: 9px; background: rgba(255,255,255,0.03);
-    }
-    .lang-toggle button {
-      background: none; border: none; cursor: pointer; font: inherit; font-size: 12px; font-weight: 600;
-      color: #8b98ad; padding: 5px 9px; border-radius: 6px; min-height: 30px;
-    }
-    .lang-toggle button[aria-pressed="true"] { background: rgba(103,232,249,0.14); color: #e2e8f0; }
-
-    /* Card footer links (AI cards) */
-    .card-link { display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; text-decoration:none; margin-top:22px; transition:gap 0.2s; }
-    .card-link:hover { gap:10px; }
-
-    /* Pricing */
-    .price-card { padding:32px; display:flex; flex-direction:column; }
-    .price-amount { font-size:38px; font-weight:800; color:#f8fafc; letter-spacing:-1px; line-height:1; }
-    .price-note { font-size:13px; color:#8b98ad; margin-top:6px; }
-    .price-card .btn-primary, .price-card .btn-ghost { margin-top:auto; justify-content:center; text-align:center; }
-
-    /* Work cards */
-    /* Recent work: moving strip of tiles */
-    .work-strip { position: relative; }
-    .work-viewport {
-      overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch;
-      padding: 8px 0 18px;
-      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
-              mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
-    }
-    .work-viewport::-webkit-scrollbar { display: none; }
-    .work-viewport:focus-visible { outline: 2px solid #67e8f9; outline-offset: -2px; }
-    .work-track { display: flex; gap: 18px; width: max-content; padding: 0 clamp(24px,6vw,80px); }
-    .work-tile {
-      flex: 0 0 300px; display: flex; flex-direction: column; text-decoration: none;
-      padding: 22px; border-radius: 18px;
-      background: rgba(255,255,255,0.03); border: 1px solid rgba(103,232,249,0.1);
-      transition: transform .25s ease, border-color .25s ease, background .25s ease;
-    }
-    .work-tile:hover { transform: translateY(-4px); border-color: rgba(103,232,249,0.35); background: rgba(103,232,249,0.05); }
-    .wt-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; }
-    .wt-icon { position: relative; width: 56px; height: 56px; border-radius: 14px; overflow: visible; flex-shrink: 0; }
-    .wt-icon img, .wt-svg { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; object-fit: cover; box-shadow: 0 6px 18px rgba(0,0,0,0.35); }
-    .wt-live { position: absolute; right: -8px; bottom: -6px; font-size: 9px; font-weight: 800; letter-spacing: .08em; color: #fff; background: #ef4444; border: 2px solid #070d18; border-radius: 6px; padding: 1px 5px; }
-    .wt-new { font-size: 11px; font-weight: 700; color: #030910; background: linear-gradient(135deg,#67e8f9,#6ee7b7); padding: 3px 9px; border-radius: 20px; }
-    .wt-tag { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; }
-    .wt-name { font-size: 17px; font-weight: 700; color: #f1f5f9; letter-spacing: -0.3px; margin-bottom: 8px; }
-    .wt-desc { font-size: 13.5px; color: #8b98ad; line-height: 1.6; margin-bottom: 16px; }
-    .wt-link { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
-    .work-controls { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
-    .work-btn {
-      width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
-      color: #cbd5e1; background: rgba(255,255,255,0.04); border: 1px solid rgba(103,232,249,0.2); transition: background .2s, color .2s;
-    }
-    .work-btn:hover { background: rgba(103,232,249,0.12); color: #fff; }
-    .work-btn .ic-play { display: none; }
-    .work-btn[aria-pressed="true"] .ic-play { display: block; }
-    .work-btn[aria-pressed="true"] .ic-pause { display: none; }
-    @media (max-width: 640px) { .work-tile { flex-basis: 262px; padding: 20px; } }
-    .footer-division { text-align: right; }
-    @media (max-width: 640px) { .footer-division { text-align: left; } }
-    .btn-primary svg, .btn-ghost svg { flex-shrink: 0; }
-    a.work-card:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
-  </style>
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 44px; }
+    .gains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .promise { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 680px) {
+    section { padding: 48px 0; }
+    .hero { padding: 36px 0 48px; }
+    .pains, .gains, .steps { grid-template-columns: 1fr; }
+    .bar img { height: 26px; }
+    .bar .btn-small .t { display: none; }
+    .bar .btn-small { padding: 10px 12px; }
+    .btn-start, .btn-wa { width: 100%; }
+    .chip { font-size: 15px; padding: 10px 15px; }
+  }
+</style>
 </head>
 <body>
-<!-- Ambient orbs -->
-<div class="orb orb-1"></div>
-<div class="orb orb-2"></div>
-<div class="orb orb-3"></div>
+<div class="bg-glow" aria-hidden="true"></div>
 
-<!-- ═══════════════════════════════════════
-     NAVBAR
-═══════════════════════════════════════ -->
-<nav class="navbar" id="navbar">
-  <div style="max-width:1280px; margin:0 auto; padding:0 clamp(16px,4vw,60px);">
-    <div style="display:flex; align-items:center; justify-content:space-between; height:70px;">
-
-      <!-- Logo -->
-      <a href="#" style="display:flex; align-items:center;">
-        <img src="assets/logo-white.png" alt="Arabex Tech Solutions" style="height:34px; width:auto; display:block;" />
-      </a>
-
-      <!-- Desktop links -->
-      <div style="display:flex; align-items:center; gap:36px;" class="desktop-nav">
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#ai" class="nav-link">AI</a>
-        <a href="#work" class="nav-link">Work</a>
-        <a href="#pricing" class="nav-link">Pricing</a>
-        <a href="#faq" class="nav-link">FAQ</a>
+<header>
+  <div class="wrap bar">
+    <a href="./" aria-label="Arabex Tech Solutions home"><img src="assets/logo-white.png" alt="Arabex Tech Solutions" width="140" height="32"></a>
+    <div class="bar-right">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
       </div>
-
-      <!-- CTA + hamburger -->
-      <div style="display:flex; align-items:center; gap:10px;">
-        <div class="lang-toggle" role="group" aria-label="Language">
-          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
-        </div>
-        <a href="https://wa.me/917994514263" target="_blank" rel="noopener" class="btn-primary nav-wa" aria-label="Chat on WhatsApp" style="display:flex; align-items:center; gap:6px; text-decoration:none; padding:9px 16px; font-size:13px; border-radius:9px;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span class="nav-wa-text">Chat on WhatsApp</span>
-        </a>
-        <button id="hamburger" style="display:none; background:none; border:none; cursor:pointer; padding:6px;" aria-label="Menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <div style="padding:20px clamp(16px,4vw,48px); display:flex; flex-direction:column; gap:20px;">
-      <a href="#services" class="nav-link">Services</a>
-      <a href="#ai" class="nav-link">AI</a>
-      <a href="#work" class="nav-link">Work</a>
-      <a href="#pricing" class="nav-link">Pricing</a>
-      <a href="#process" class="nav-link">Process</a>
-      <a href="#faq" class="nav-link">FAQ</a>
-    </div>
-  </div>
-</nav>
-
-<!-- ═══════════════════════════════════════
-     HERO
-═══════════════════════════════════════ -->
-<section style="position:relative; min-height:100vh; display:flex; align-items:center; padding:100px clamp(24px,6vw,80px) 64px; z-index:1;" class="grid-bg hero-section">
-  <div style="max-width:1280px; margin:0 auto; width:100%;">
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;" class="hero-grid">
-
-      <!-- Left: copy -->
-      <div class="fade-in">
-        <!-- Badge -->
-        <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:28px;">
-          <span style="width:7px; height:7px; background:#67e8f9; border-radius:50%; display:inline-block; box-shadow:0 0 8px #67e8f9;"></span>
-          <span data-lang="en" style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Technology partner for growing businesses</span>
-          <span data-lang="ml" lang="ml" style="font-size:13px; font-weight:600; color:#67e8f9;">വളരുന്ന ബിസിനസുകൾക്കുള്ള ടെക്നോളജി പങ്കാളി</span>
-        </div>
-
-        <h1 data-lang="en" style="font-size:clamp(32px,4.5vw,58px); font-weight:800; line-height:1.1; letter-spacing:-1.5px; margin-bottom:24px; color:#f8fafc;">
-          Technology should<br/>
-          <span class="grad-text">grow</span> your business —<br/>
-          not complicate it.
-        </h1>
-        <h1 data-lang="ml" lang="ml" style="font-size:clamp(28px,3.6vw,46px); font-weight:800; margin-bottom:24px; color:#f8fafc;">
-          ടെക്നോളജി നിങ്ങളുടെ ബിസിനസിനെ<br/>
-          <span class="grad-text">വളർത്തണം</span> —<br/>
-          സങ്കീർണ്ണമാക്കരുത്.
-        </h1>
-
-        <p data-lang="en" style="font-size:clamp(15px,1.5vw,17px); line-height:1.7; color:#94a3b8; max-width:520px; margin-bottom:36px; font-weight:400;">
-          Most small businesses don't need more tools. They need the right ones, set up properly. We assist growing businesses in getting found by customers and taking the repetitive work off their hands — <strong style="color:#cbd5e1;">practical technology, matched to how you actually run</strong>.
-        </p>
-        <p data-lang="ml" lang="ml" style="font-size:clamp(15px,1.5vw,17px); line-height:1.85; color:#94a3b8; max-width:540px; margin-bottom:36px; font-weight:400;">
-          മിക്ക ചെറുകിട ബിസിനസുകൾക്കും കൂടുതൽ ടൂളുകൾ ആവശ്യമില്ല — ശരിയായവ, ശരിയായി സജ്ജീകരിച്ചതാണ് വേണ്ടത്. ഉപഭോക്താക്കൾ നിങ്ങളെ എളുപ്പത്തിൽ കണ്ടെത്താനും, ആവർത്തിച്ചുള്ള ജോലികൾ കുറയ്ക്കാനും ഞങ്ങൾ സഹായിക്കുന്നു — <strong style="color:#cbd5e1;">നിങ്ങളുടെ പ്രവർത്തന രീതിക്ക് ഇണങ്ങുന്ന പ്രായോഗിക ടെക്നോളജി</strong>.
-        </p>
-
-        <!-- CTA row -->
-        <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
-          <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20to%20start%20a%20website%20/%20AI%20project." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <span data-lang="en">Start Your Build</span><span data-lang="ml" lang="ml">പ്രോജക്റ്റ് തുടങ്ങാം</span>
-          </a>
-          <a href="#pricing" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px;">
-            <span data-lang="en">See Prices</span><span data-lang="ml" lang="ml">നിരക്കുകൾ കാണാം</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg>
-          </a>
-        </div>
-
-      </div>
-
-      <!-- Right: browser mockup -->
-      <div class="fade-in" style="transition-delay:0.2s;">
-        <div class="grad-border-wrap browser-mockup" style="max-width:540px; margin:0 auto;">
-          <div class="grad-border-inner">
-            <!-- Browser chrome -->
-            <div class="browser-bar" style="padding:12px 16px; display:flex; align-items:center; gap:10px;">
-              <div style="display:flex; gap:6px;">
-                <div class="dot" style="background:#ff5f56;"></div>
-                <div class="dot" style="background:#ffbd2e;"></div>
-                <div class="dot" style="background:#27c93f;"></div>
-              </div>
-              <div style="flex:1; background:rgba(255,255,255,0.05); border-radius:6px; padding:5px 12px; display:flex; align-items:center; gap:6px;">
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#8b98ad" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                <span style="font-size:11px; color:#8592a8; font-family:monospace;">greenleafbakery.in</span>
-              </div>
-              <div style="width:28px; height:18px; background:linear-gradient(135deg,#06b6d4,#10b981); border-radius:4px; display:flex; align-items:center; justify-content:center;">
-                <span style="font-size:8px; font-weight:700; color:#030910;">LIVE</span>
-              </div>
-            </div>
-
-            <!-- Mockup content: sample client page -->
-            <div style="background:linear-gradient(180deg, #0a1628 0%, #070d18 100%); padding:22px; min-height:320px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
-                <div style="display:flex; align-items:center; gap:8px;">
-                  <div style="width:26px; height:26px; border-radius:7px; background:linear-gradient(135deg,#06b6d4,#10b981); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; color:#030910;">G</div>
-                  <span style="font-size:13px; font-weight:700; color:#f1f5f9;">Green Leaf Bakery</span>
-                </div>
-                <span style="font-size:10px; font-weight:600; color:#6ee7b7; background:rgba(110,231,183,0.1); border:1px solid rgba(110,231,183,0.25); padding:3px 8px; border-radius:20px;">● Open now</span>
-              </div>
-              <div style="background:rgba(255,255,255,0.025); border:1px solid rgba(103,232,249,0.1); border-radius:12px; padding:18px; margin-bottom:14px;">
-                <div style="font-size:17px; font-weight:700; color:#f8fafc; margin-bottom:6px;">Fresh cakes, baked daily in Alappuzha</div>
-                <div style="font-size:11.5px; color:#8b98ad; line-height:1.6; margin-bottom:14px;">Custom birthday &amp; wedding cakes · Same-day orders before 2 PM</div>
-                <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                  <span style="display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:700; color:#030910; background:linear-gradient(135deg,#25d366,#10b981); padding:7px 12px; border-radius:7px;">WhatsApp Order</span>
-                  <span style="display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:#67e8f9; border:1px solid rgba(103,232,249,0.3); padding:7px 12px; border-radius:7px;">Call Now</span>
-                  <span style="display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:#a5b4fc; border:1px solid rgba(165,180,252,0.3); padding:7px 12px; border-radius:7px;">Directions</span>
-                </div>
-              </div>
-              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:14px;">
-                <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(103,232,249,0.08); border-radius:8px; padding:10px;">
-                  <div style="font-size:10px; color:#8b98ad; margin-bottom:3px;">Hours</div><div style="font-size:11.5px; font-weight:600; color:#e2e8f0;">8 AM – 9 PM</div>
-                </div>
-                <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(110,231,183,0.1); border-radius:8px; padding:10px;">
-                  <div style="font-size:10px; color:#8b98ad; margin-bottom:3px;">Google rating</div><div style="font-size:11.5px; font-weight:600; color:#e2e8f0;">★ Reviews linked</div>
-                </div>
-                <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(165,180,252,0.1); border-radius:8px; padding:10px;">
-                  <div style="font-size:10px; color:#8b98ad; margin-bottom:3px;">Menu</div><div style="font-size:11.5px; font-weight:600; color:#e2e8f0;">Prices listed</div>
-                </div>
-              </div>
-              <div style="background:rgba(255,255,255,0.025); border:1px solid rgba(255,255,255,0.05); border-radius:8px; padding:12px; display:flex; align-items:center; gap:12px;">
-                <div style="width:36px; height:36px; border-radius:50%; border:3px solid #22c55e; display:flex; align-items:center; justify-content:center;">
-                  <span style="font-size:11px; font-weight:700; color:#22c55e;">98</span>
-                </div>
-                <div style="flex:1;">
-                  <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-                    <span style="font-size:10px; color:#8b98ad;">Mobile speed score</span>
-                    <span style="font-size:10px; color:#22c55e;">Excellent</span>
-                  </div>
-                  <div style="height:4px; background:rgba(255,255,255,0.05); border-radius:2px; overflow:hidden;">
-                    <div style="width:98%; height:100%; background:linear-gradient(90deg,#22c55e,#67e8f9);"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p class="browser-mockup" style="text-align:center; font-size:11px; color:#8592a8; margin-top:10px;">Sample client page — the kind of page we build</p>
-
-        <!-- Floating stat cards -->
-        <div style="display:flex; justify-content:center; gap:12px; margin-top:16px; flex-wrap:wrap;" class="hero-floats">
-          <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
-            <span style="font-size:18px;">⚡</span>
-            <div>
-              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">48 hrs</div>
-              <div style="font-size:11px; color:#8b98ad;">Delivery</div>
-            </div>
-          </div>
-          <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
-            <span style="font-size:18px;">🚀</span>
-            <div>
-              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">Sub-1s</div>
-              <div style="font-size:11px; color:#8b98ad;">Page Load</div>
-            </div>
-          </div>
-          <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
-            <span style="font-size:18px;">💰</span>
-            <div>
-              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">₹4,999</div>
-              <div style="font-size:11px; color:#8b98ad;">Starting price</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     SERVICES
-═══════════════════════════════════════ -->
-<section style="position:relative; padding:56px clamp(24px,6vw,80px) 0; z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;" class="fade-in">
-    <h2 style="font-size:clamp(24px,2.8vw,34px); font-weight:700; letter-spacing:-0.7px; color:#f8fafc; margin-bottom:28px;">Services</h2>
-
-    <div style="display:flex; flex-direction:column; gap:12px;">
-
-      <a href="#services" class="glass glass-hover" style="display:flex; align-items:center; gap:20px; padding:22px 26px; text-decoration:none;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#6ee7b7; letter-spacing:0.16em; flex-shrink:0;">01</span>
-        <span style="flex:1; min-width:0;">
-          <span style="display:block; font-size:17px; font-weight:700; color:#f1f5f9; letter-spacing:-0.3px; margin-bottom:4px;">Your Business Deserves a Real Online Home</span>
-          <span style="display:block; font-size:13.5px; color:#8b98ad; line-height:1.6;">Landing pages that turn visitors into real inquiries — WhatsApp, calling, maps, mobile-ready.</span>
-        </span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" style="flex-shrink:0;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-
-      <a href="#ai" class="glass glass-hover" style="display:flex; align-items:center; gap:20px; padding:22px 26px; text-decoration:none;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#a5b4fc; letter-spacing:0.16em; flex-shrink:0;">02</span>
-        <span style="flex:1; min-width:0;">
-          <span style="display:block; font-size:17px; font-weight:700; color:#f1f5f9; letter-spacing:-0.3px; margin-bottom:4px;">Is Your Business Using AI Yet?</span>
-          <span style="display:block; font-size:13.5px; color:#8b98ad; line-height:1.6;">Practical AI for everyday work — WhatsApp agents, content, operations, smart assistants.</span>
-        </span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="2" style="flex-shrink:0;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-
-      <a href="#dawah" class="glass glass-hover" style="display:flex; align-items:center; gap:20px; padding:22px 26px; text-decoration:none;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#67e8f9; letter-spacing:0.16em; flex-shrink:0;">03</span>
-        <span style="flex:1; min-width:0;">
-          <span style="display:block; font-size:17px; font-weight:700; color:#f1f5f9; letter-spacing:-0.3px; margin-bottom:4px;">Da'wah Project Support</span>
-          <span style="display:block; font-size:13.5px; color:#8b98ad; line-height:1.6;">Reduced cost, or free where it's deserved — sites, searchable archives, reading apps.</span>
-        </span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2" style="flex-shrink:0;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<section id="services" style="position:relative; padding:56px clamp(24px,6vw,80px) 56px; z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;">
-
-    <div style="text-align:center; margin-bottom:44px;" class="fade-in">
-      <div style="display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:18px;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#6ee7b7; letter-spacing:0.18em;">01</span>
-        <span style="width:34px; height:1px; background:linear-gradient(90deg, #6ee7b7, transparent);"></span>
-        <span style="font-size:11px; font-weight:600; color:#8b98ad; letter-spacing:0.16em; text-transform:uppercase;">Your Online Presence</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Your Business Deserves<br/>a <span class="grad-text">Real Online Home</span>
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:520px; margin:0 auto; line-height:1.7;">
-        Everything a customer needs to find you, reach you, and trust you — on the device they're already holding.
-      </p>
-    </div>
-
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
-
-      <!-- Service 1 -->
-      <div class="glass glass-hover fade-in" style="padding:32px;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(103,232,249,0.15),rgba(103,232,249,0.05)); border:1px solid rgba(103,232,249,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="1.8"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Direct WhatsApp &amp; One-Tap Calling</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Customers reach you instantly — no forms, no waiting. One tap goes straight to your phone or WhatsApp.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px; margin-bottom:24px;">
-          <div class="check-item" style="color:#94a3b8;">Click-to-chat WhatsApp button</div>
-          <div class="check-item" style="color:#94a3b8;">One-tap calling on mobile</div>
-          <div class="check-item" style="color:#94a3b8;">No contact forms to fill in</div>
-          <div class="check-item" style="color:#94a3b8;">Inquiries land where you already are</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20a%20quote%20for%20a%20business%20website." target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#67e8f9; text-decoration:none; transition:gap 0.2s;">
-          Get a Quote
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- Service 2 -->
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.1s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(110,231,183,0.15),rgba(110,231,183,0.05)); border:1px solid rgba(110,231,183,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Google Maps &amp; Location Integration</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Help people find your shop or office with ease. Your location is embedded, tappable, and opens straight into navigation.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px; margin-bottom:24px;">
-          <div class="check-item" style="color:#94a3b8;">Embedded Google Maps view</div>
-          <div class="check-item" style="color:#94a3b8;">Tap to open in navigation</div>
-          <div class="check-item" style="color:#94a3b8;">Business hours &amp; address block</div>
-          <div class="check-item" style="color:#94a3b8;">Works for shops and offices</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20how%20does%20the%20Google%20Maps%20%26%20location%20setup%20work%3F" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#6ee7b7; text-decoration:none; transition:gap 0.2s;">
-          See How It Works
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- Service 3 -->
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.2s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(165,180,252,0.15),rgba(165,180,252,0.05)); border:1px solid rgba(165,180,252,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">100% Mobile-Ready</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Looks perfect on every phone, tablet, and screen. Most of your customers arrive on mobile — the page is built for them first.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px; margin-bottom:24px;">
-          <div class="check-item" style="color:#94a3b8;">Mobile-first layout</div>
-          <div class="check-item" style="color:#94a3b8;">Tested on phone and tablet</div>
-          <div class="check-item" style="color:#94a3b8;">Readable text, large tap targets</div>
-          <div class="check-item" style="color:#94a3b8;">Fast on slower connections</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20can%20I%20see%20a%20sample%20page%20on%20mobile%3F" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#a5b4fc; text-decoration:none; transition:gap 0.2s;">
-          Preview on Mobile
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- Service 4 -->
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.3s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(251,191,36,0.12),rgba(251,191,36,0.04)); border:1px solid rgba(251,191,36,0.18); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Secure &amp; Reliable</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Built with speed, performance, and security in mind — plus weekly backups and uptime monitoring so the page stays up.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px; margin-bottom:24px;">
-          <div class="check-item" style="color:#94a3b8;">HTTPS secured by default</div>
-          <div class="check-item" style="color:#94a3b8;">Weekly automated backups</div>
-          <div class="check-item" style="color:#94a3b8;">24/7 uptime monitoring</div>
-          <div class="check-item" style="color:#94a3b8;">Priority WhatsApp support</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20to%20know%20about%20the%20support%20%26%20care%20plan." target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#fbbf24; text-decoration:none; transition:gap 0.2s;">
-          Ask About Support
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     AI FOR BUSINESS
-═══════════════════════════════════════ -->
-<section id="ai" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;">
-
-    <div style="text-align:center; margin-bottom:44px;" class="fade-in">
-      <div style="display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:18px;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#a5b4fc; letter-spacing:0.18em;">02</span>
-        <span style="width:34px; height:1px; background:linear-gradient(90deg, #a5b4fc, transparent);"></span>
-        <span style="font-size:11px; font-weight:600; color:#8b98ad; letter-spacing:0.16em; text-transform:uppercase;">Practical AI. Real results. No hype.</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Is Your Business <span class="grad-text">Using AI</span> Yet?
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:620px; margin:0 auto; line-height:1.7;">
-        AI isn't just for big companies anymore. Used right, it saves you hours every week and helps you serve customers faster — even while you sleep. We help small businesses put AI to work in practical, everyday ways.
-      </p>
-    </div>
-
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
-
-      <div class="glass glass-hover fade-in" style="padding:32px;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(110,231,183,0.15),rgba(110,231,183,0.05)); border:1px solid rgba(110,231,183,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">WhatsApp &amp; Meta AI Agents</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Auto-reply to common questions, share prices, take booking details, and greet customers instantly — 24/7.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Instant replies to common questions</div>
-          <div class="check-item" style="color:#94a3b8;">Share prices and catalogues on request</div>
-          <div class="check-item" style="color:#94a3b8;">Capture booking details automatically</div>
-          <div class="check-item" style="color:#94a3b8;">Always-on, 24/7 coverage</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20a%20WhatsApp%20AI%20agent%20for%20my%20business." target="_blank" rel="noopener" class="card-link" style="color:#6ee7b7;">
-          Set up a WhatsApp agent
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.1s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(103,232,249,0.15),rgba(103,232,249,0.05)); border:1px solid rgba(103,232,249,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Content &amp; Marketing</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Generate captions, product descriptions, and reply drafts in minutes instead of hours.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Social captions in your brand voice</div>
-          <div class="check-item" style="color:#94a3b8;">Product and service descriptions</div>
-          <div class="check-item" style="color:#94a3b8;">Draft replies ready to review</div>
-          <div class="check-item" style="color:#94a3b8;">Hours of writing cut to minutes</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20help%20with%20AI%20for%20content%20%26%20marketing." target="_blank" rel="noopener" class="card-link" style="color:#67e8f9;">
-          Ask about content help
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.2s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(251,191,36,0.12),rgba(251,191,36,0.04)); border:1px solid rgba(251,191,36,0.18); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.8"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Daily Operations</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Summarize messages, organize customer info, draft quotations, and cut down repetitive admin work.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Message and enquiry summaries</div>
-          <div class="check-item" style="color:#94a3b8;">Customer info kept organized</div>
-          <div class="check-item" style="color:#94a3b8;">Quotation drafts on demand</div>
-          <div class="check-item" style="color:#94a3b8;">Less repetitive admin every week</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20to%20use%20AI%20to%20reduce%20admin%20work." target="_blank" rel="noopener" class="card-link" style="color:#fbbf24;">
-          Automate my admin
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <div class="glass glass-hover fade-in" style="padding:32px; transition-delay:0.3s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(165,180,252,0.15),rgba(165,180,252,0.05)); border:1px solid rgba(165,180,252,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="1.8"><path d="M12 2a5 5 0 00-5 5v1a4 4 0 00-1 7.9V17a3 3 0 003 3h6a3 3 0 003-3v-1.1A4 4 0 0017 8V7a5 5 0 00-5-5z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Claude &amp; Smart Assistants for Business</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Set up AI tools that help your team write, plan, and research faster.
-        </p>
-        <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Assistant setup for your team</div>
-          <div class="check-item" style="color:#94a3b8;">Faster writing, planning, research</div>
-          <div class="check-item" style="color:#94a3b8;">Tools matched to how you work</div>
-          <div class="check-item" style="color:#94a3b8;">Guidance on getting started</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20AI%20assistants%20set%20up%20for%20my%20team." target="_blank" rel="noopener" class="card-link" style="color:#a5b4fc;">
-          Get my team set up
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-    </div>
-
-    <div class="glass fade-in" style="margin-top:24px; padding:28px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;">
-      <div style="max-width:620px;">
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:8px; letter-spacing:-0.3px;">Not sure where to start?</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7;">
-          That's exactly what we help with — we look at how your business runs and set up the tools that actually fit. AI handles the repetitive work, so you and your team can focus on customers and growth.
-        </p>
-      </div>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20not%20sure%20where%20to%20start%20with%20AI%20%E2%80%94%20can%20we%20talk%3F" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;">
-        Talk About AI
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <a href="start.html" class="btn btn-start btn-small" aria-label="Let's start">
+        <span class="t"><span data-lang="en">Let's start</span><span data-lang="ml" lang="ml">നമുക്ക് ആരംഭിക്കാം</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </div>
   </div>
-</section>
+</header>
 
-<!-- ═══════════════════════════════════════
-     DA'WAH PROJECT SUPPORT
-═══════════════════════════════════════ -->
-<section id="dawah" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;">
-
-    <div style="text-align:center; margin-bottom:44px;" class="fade-in">
-      <div style="display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:18px;">
-        <span style="font-family:monospace; font-size:12px; font-weight:700; color:#67e8f9; letter-spacing:0.18em;">03</span>
-        <span style="width:34px; height:1px; background:linear-gradient(90deg, #67e8f9, transparent);"></span>
-        <span style="font-size:11px; font-weight:600; color:#8b98ad; letter-spacing:0.16em; text-transform:uppercase;">Reduced cost, or free where it's deserved</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Da'wah <span class="grad-text">Project Support</span>
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:620px; margin:0 auto; line-height:1.7;">
-        Arabex takes on Islamic da'wah work at reduced cost, and free of charge where the project deserves it.
-      </p>
-    </div>
-
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
-
-      <div class="glass fade-in" style="padding:32px;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(103,232,249,0.15),rgba(103,232,249,0.05)); border:1px solid rgba(103,232,249,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Who it's for</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Work that serves the public rather than a business.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Mosques</div>
-          <div class="check-item" style="color:#94a3b8;">Madrasas</div>
-          <div class="check-item" style="color:#94a3b8;">Islamic publishers</div>
-          <div class="check-item" style="color:#94a3b8;">Non-profit da'wah channels &amp; teachers</div>
-        </div>
-      </div>
-
-      <div class="glass fade-in" style="padding:32px; transition-delay:0.1s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(110,231,183,0.15),rgba(110,231,183,0.05)); border:1px solid rgba(110,231,183,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">What we build</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Tell us what the project needs and we build it — work like the following.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Websites</div>
-          <div class="check-item" style="color:#94a3b8;">Searchable archives of fatwas, lessons, articles</div>
-          <div class="check-item" style="color:#94a3b8;">Mobile-friendly reading apps</div>
-          <div class="check-item" style="color:#94a3b8;">WhatsApp or Telegram content into a searchable site</div>
-        </div>
-      </div>
-
-      <div class="glass fade-in" style="padding:32px; transition-delay:0.2s;">
-        <div style="width:48px; height:48px; background:linear-gradient(135deg,rgba(165,180,252,0.15),rgba(165,180,252,0.05)); border:1px solid rgba(165,180,252,0.2); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
-        </div>
-        <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">What it costs</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Reduced rates as standard. No cost for projects that serve the public with no revenue behind them.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:7px;">
-          <div class="check-item" style="color:#94a3b8;">Reduced rates as standard</div>
-          <div class="check-item" style="color:#94a3b8;">Free where there's no revenue behind it</div>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="glass fade-in" style="margin-top:24px; padding:28px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;">
-      <div style="max-width:620px;">
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:8px; letter-spacing:-0.3px;">Ask about your project</h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7;">
-          Message us on WhatsApp with what the project is and who runs it. One recent example of this work is the Malayalam fatwa archive built for the Call to Allah channel.
-        </p>
-      </div>
-      <a href="https://wa.me/917994514263?text=Assalamu%20alaikum%2C%20I%27d%20like%20to%20ask%20about%20support%20for%20a%20da%27wah%20project." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;">
-        WhatsApp +91 79945 14263
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     RECENT WORK
-═══════════════════════════════════════ -->
-<section id="work" style="position:relative; padding:56px 0; z-index:1;">
-  <div style="max-width:1280px; margin:0 auto; padding:0 clamp(24px,6vw,80px);">
-    <div style="text-align:center; margin-bottom:36px;" class="fade-in">
-      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:20px;">
-        <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Live and in use</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Recent <span class="grad-text">Work</span>
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:560px; margin:0 auto; line-height:1.7;">
-        Real sites and apps we have built and run — tap any of them and see how they feel on your phone.
-      </p>
-    </div>
-  </div>
-  <div class="work-strip" aria-label="Recent work">
-    <div class="work-viewport" tabindex="0" aria-label="Recent work, scroll sideways for more">
-      <div class="work-track">
-        <a href="https://riwaya.blog/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/riwaya.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
-            <span class="wt-new">New</span>
-          </span>
-          <span class="wt-tag" style="color:#67e8f9;">Blog · Da'wah</span>
-          <span class="wt-name">Riwaya</span>
-          <span class="wt-desc">Malayalam blog answering criticisms of the hadith, for Kulliyyathul Hadees, Jamia Al Hind — with fast search across every article.</span>
-          <span class="wt-link" style="color:#67e8f9;">Read the blog <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/madinah-homestay/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#f472b6,#a855f7);"><span style="font-size:26px; font-weight:800; color:#fff;">M</span></span></span>
-            
-          </span>
-          <span class="wt-tag" style="color:#f9a8d4;">Hospitality · Client</span>
-          <span class="wt-name">Madeena Home Stay</span>
-          <span class="wt-desc">Booking site for a private homestay in Madinah — rooms, gallery, season rates, Maps, and bookings straight to WhatsApp.</span>
-          <span class="wt-link" style="color:#f9a8d4;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/aliflaammeem/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/aliflaammeem.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
-            <span class="wt-new">New</span>
-          </span>
-          <span class="wt-tag" style="color:#7dd3fc;">Education</span>
-          <span class="wt-name">Alif Laam Meem Academy</span>
-          <span class="wt-desc">Portal for an Islamic studies academy — every class series gets its own study page with notes, PDFs and quizzes.</span>
-          <span class="wt-link" style="color:#7dd3fc;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/miqyas/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/miqyas.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
-            
-          </span>
-          <span class="wt-tag" style="color:#a5b4fc;">Web app</span>
-          <span class="wt-name">Miqyas by Arabex</span>
-          <span class="wt-desc">A free Arabic translator assessment with 3,800+ verified questions, scored instantly in the browser.</span>
-          <span class="wt-link" style="color:#a5b4fc;">Try it <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/islamic-quiz/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/islamic-quiz.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
-            <span class="wt-new">New</span>
-          </span>
-          <span class="wt-tag" style="color:#fcd34d;">Learning app</span>
-          <span class="wt-name">Abu Bakr (RA) Class Quiz</span>
-          <span class="wt-desc">Quiz, flashcards and class notes for a weekly class series — installs on the phone like an app.</span>
-          <span class="wt-link" style="color:#fcd34d;">Play the quiz <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/miqyas-live/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/miqyas.png" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="wt-live" aria-hidden="true">LIVE</span></span>
-            <span class="wt-new">New</span>
-          </span>
-          <span class="wt-tag" style="color:#fca5a5;">Live quiz</span>
-          <span class="wt-name">Miqyas Live</span>
-          <span class="wt-desc">Kahoot-style live Arabic ⇄ English translation quizzes — players join from their phones with a game PIN.</span>
-          <span class="wt-link" style="color:#fca5a5;">Join a game <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/studyinsaudi/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><img src="assets/work/studyinsaudi.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
-            
-          </span>
-          <span class="wt-tag" style="color:#67e8f9;">Education</span>
-          <span class="wt-name">Study in Saudi</span>
-          <span class="wt-desc">Guidance for students applying to Saudi universities and scholarships — from choosing a course to a ready application.</span>
-          <span class="wt-link" style="color:#67e8f9;">Visit site <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://arabexinternational.com/certificate-translation/" target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#10b981,#0e7490);"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span></span>
-            
-          </span>
-          <span class="wt-tag" style="color:#6ee7b7;">Service page</span>
-          <span class="wt-name">Certificate Translation</span>
-          <span class="wt-desc">A focused landing page that turns visitors into WhatsApp enquiries for certificate and document translation.</span>
-          <span class="wt-link" style="color:#6ee7b7;">Visit page <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-        <a href="https://wa.me/917994514263?text=Assalamu%20alaikum%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20the%20Call%20to%20Allah%20fatwa%20archive." target="_blank" rel="noopener" class="work-tile">
-          <span class="wt-top">
-            <span class="wt-icon"><span class="wt-svg" style="background:linear-gradient(135deg,#f59e0b,#b45309);"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/><path d="M4 19.5A2.5 2.5 0 006.5 22H20v-5"/><circle cx="12" cy="9.5" r="2.6"/><path d="M14 11.5l2 2"/></svg></span></span>
-            
-          </span>
-          <span class="wt-tag" style="color:#fbbf24;">Da'wah</span>
-          <span class="wt-name">Call to Allah Fatwa Archive</span>
-          <span class="wt-desc">A searchable Malayalam fatwa archive for the Call to Allah channel — years of WhatsApp content made easy to find.</span>
-          <span class="wt-link" style="color:#fbbf24;">Ask us for a demo <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17l10-10M7 7h10v10"/></svg></span>
-        </a>
-      </div>
-    </div>
-    <div class="work-controls">
-      <button type="button" class="work-btn" data-work-dir="-1" aria-label="Previous work">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-      </button>
-      <button type="button" class="work-btn" data-work-pause aria-label="Pause moving strip" aria-pressed="false">
-        <svg class="ic-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
-        <svg class="ic-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-      </button>
-      <button type="button" class="work-btn" data-work-dir="1" aria-label="Next work">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     PRICING
-═══════════════════════════════════════ -->
-<section id="pricing" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:1280px; margin:0 auto;">
-    <div style="text-align:center; margin-bottom:48px;" class="fade-in">
-      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:20px;">
-        <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Simple, fixed prices</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Plans That <span class="grad-text">Fit Your Budget</span>
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:560px; margin:0 auto; line-height:1.7;">
-        One-time prices for growing businesses. Your quote is fixed before we start — no surprise bills.
-      </p>
-    </div>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:24px; align-items:stretch;">
-      <div class="glass price-card fade-in" style="position:relative;">
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Starter Page</h3>
-        <div class="price-amount">₹4,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">One fast, mobile-first page that gets customers to call or message you.</p>
-        <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Single landing page</div>
-          <div class="check-item" style="color:#94a3b8;">WhatsApp &amp; one-tap call buttons</div>
-          <div class="check-item" style="color:#94a3b8;">Google Maps &amp; business hours</div>
-          <div class="check-item" style="color:#94a3b8;">Ready in 48 hours</div>
-          <div class="check-item" style="color:#94a3b8;">1 round of revisions</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Starter%20Page%20%28%E2%82%B94%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Start with Starter</a>
-      </div>
-      <div class="glass price-card fade-in pricing-popular" style="position:relative;">
-        <span style="position:absolute; top:-12px; left:32px; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#030910; background:linear-gradient(135deg,#06b6d4,#10b981); padding:4px 12px; border-radius:20px;">Most popular</span>
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Business Website</h3>
-        <div class="price-amount">₹12,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">A complete site for an established shop, clinic, institute or office.</p>
-        <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Up to 5 pages</div>
-          <div class="check-item" style="color:#94a3b8;">Google Business Profile setup</div>
-          <div class="check-item" style="color:#94a3b8;">Basic SEO so customers find you</div>
-          <div class="check-item" style="color:#94a3b8;">Enquiry &amp; WhatsApp integration</div>
-          <div class="check-item" style="color:#94a3b8;">2 rounds of revisions</div>
-          <div class="check-item" style="color:#94a3b8;">1 month free care</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20Website%20plan%20%28%E2%82%B912%2C999%29." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Choose Business</a>
-      </div>
-      <div class="glass price-card fade-in" style="position:relative;">
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Business + AI</h3>
-        <div class="price-amount">₹24,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">Your website plus AI that answers customers and cuts admin work.</p>
-        <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Everything in Business Website</div>
-          <div class="check-item" style="color:#94a3b8;">WhatsApp AI auto-reply agent</div>
-          <div class="check-item" style="color:#94a3b8;">Price &amp; catalogue sharing on request</div>
-          <div class="check-item" style="color:#94a3b8;">AI assistant setup for your team</div>
-          <div class="check-item" style="color:#94a3b8;">3 months free care</div>
-        </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20%2B%20AI%20plan%20%28%E2%82%B924%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Talk About Business + AI</a>
-      </div>
-    </div>
-    <div class="glass fade-in" style="margin-top:24px; padding:24px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;">
-      <div style="max-width:720px;">
-        <h3 style="font-size:16px; font-weight:700; color:#f1f5f9; margin-bottom:6px;">Care plan — ₹999 / month <span style="font-weight:500; color:#8b98ad;">(optional)</span></h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7;">Small edits, backups, uptime monitoring and priority WhatsApp support. Domain and hosting are billed at cost, with no markup. Da'wah projects get reduced rates or free support.</p>
-      </div>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20have%20a%20question%20about%20pricing." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;">Ask a pricing question</a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     PROCESS
-═══════════════════════════════════════ -->
-<section id="process" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:1000px; margin:0 auto;">
-
-    <div style="text-align:center; margin-bottom:44px;" class="fade-in">
-      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:20px;">
-        <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">No Hidden Steps</span>
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        How We <span class="grad-text">Work</span>
-      </h2>
-      <p style="font-size:16px; color:#8b98ad; max-width:480px; margin:0 auto; line-height:1.7;">
-        Three clear steps. Timelines you can hold us to. No surprises after the kickoff call.
-      </p>
-    </div>
-
-    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:32px; position:relative;" class="fade-in process-grid">
-
-      <!-- Step 1 -->
-      <div style="text-align:center; position:relative;">
-        <div style="position:relative; display:inline-block; margin-bottom:24px;">
-          <div style="width:72px; height:72px; background:linear-gradient(135deg,rgba(103,232,249,0.12),rgba(103,232,249,0.04)); border:1px solid rgba(103,232,249,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="1.8"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-          </div>
-          <div style="position:absolute; top:-4px; right:-4px; width:22px; height:22px; background:linear-gradient(135deg,#06b6d4,#10b981); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#030910;">01</div>
-        </div>
-        <!-- Connector -->
-        <div class="step-line"></div>
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:10px;">Asset &amp; Goal Intake</h3>
-        <p style="font-size:13.5px; color:#8b98ad; line-height:1.7;">Share your logo, service offerings, contact info, and any brand references. We ask exactly what we need — nothing more.</p>
-      </div>
-
-      <!-- Step 2 -->
-      <div style="text-align:center; position:relative;">
-        <div style="position:relative; display:inline-block; margin-bottom:24px;">
-          <div style="width:72px; height:72px; background:linear-gradient(135deg,rgba(110,231,183,0.12),rgba(110,231,183,0.04)); border:1px solid rgba(110,231,183,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-          </div>
-          <div style="position:absolute; top:-4px; right:-4px; width:22px; height:22px; background:linear-gradient(135deg,#06b6d4,#10b981); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#030910;">02</div>
-        </div>
-        <div class="step-line"></div>
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:10px;">48-Hour Rapid Build</h3>
-        <p style="font-size:13.5px; color:#8b98ad; line-height:1.7;">Your staging link is delivered within 2 business days of receiving all assets. One round of revisions is included.</p>
-      </div>
-
-      <!-- Step 3 -->
-      <div style="text-align:center;">
-        <div style="position:relative; display:inline-block; margin-bottom:24px;">
-          <div style="width:72px; height:72px; background:linear-gradient(135deg,rgba(165,180,252,0.12),rgba(165,180,252,0.04)); border:1px solid rgba(165,180,252,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="1.8"><path d="M5 12l5 5L20 7"/></svg>
-          </div>
-          <div style="position:absolute; top:-4px; right:-4px; width:22px; height:22px; background:linear-gradient(135deg,#06b6d4,#10b981); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#030910;">03</div>
-        </div>
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:10px;">Zero-Friction Launch</h3>
-        <p style="font-size:13.5px; color:#8b98ad; line-height:1.7;">Your domain is connected, analytics are set up, and the page goes live. We walk you through it so you know how everything works.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     FAQ
-═══════════════════════════════════════ -->
-<section id="faq" style="position:relative; padding:56px clamp(24px,6vw,80px); z-index:1;">
-  <div style="max-width:780px; margin:0 auto;">
-
-    <div style="text-align:center; margin-bottom:36px;" class="fade-in">
-      <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc;">
-        Questions, <span class="grad-text">Answered</span>
-      </h2>
-    </div>
-
-    <div style="display:flex; flex-direction:column; gap:12px;" class="fade-in">
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">What do you need from me to get started?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Your logo, a short description of what you offer, and your contact details. If you have photos or existing marketing material, send those too. We will tell you exactly what is missing before we begin — no long forms to fill in.
-          </div>
-        </div>
-      </div>
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How long does it take?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Most landing pages are ready within a few days once we have your content. AI setups depend on what you want automated, so we agree a timeline with you after a short conversation.
-          </div>
-        </div>
-      </div>
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How is pricing handled?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Pages start at ₹4,999 and full business websites at ₹12,999 — see the plans above. We confirm a fixed quote with you before any work starts, so the price you agree is the price you pay.
-          </div>
-        </div>
-      </div>
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">Can you update the page later?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Yes. Send us the change over WhatsApp and we will handle it. Small edits are usually done the same or next working day.
-          </div>
-        </div>
-      </div>
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">Do I need to know anything technical?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            No. We handle the setup, the hosting, and the technical side. You tell us about your business and we take it from there.
-          </div>
-        </div>
-      </div>
-
-      <div class="glass faq-item" style="overflow:hidden;">
-        <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How do I reach you?</span>
-          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-        </button>
-        <div class="faq-answer">
-          <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            WhatsApp is fastest — message +91 79945 14263 and you will usually hear back the same day. You can also email arabextechsolutions@gmail.com if you prefer to write in detail.
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     CONTACT CTA
-═══════════════════════════════════════ -->
-<section style="position:relative; padding:40px clamp(24px,6vw,80px) 72px; z-index:1;">
-  <div style="max-width:920px; margin:0 auto;">
-    <div class="grad-border-wrap fade-in">
-      <div class="grad-border-inner cta-inner" style="padding:44px 40px; text-align:center;">
-        <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:24px;">
-          <span style="width:7px; height:7px; background:#67e8f9; border-radius:50%; display:inline-block; box-shadow:0 0 8px #67e8f9;"></span>
-          <span data-lang="en" style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Ready to build?</span>
-          <span data-lang="ml" lang="ml" style="font-size:13px; font-weight:600; color:#67e8f9;">തുടങ്ങാൻ തയ്യാറാണോ?</span>
-        </div>
-        <h2 data-lang="en" style="font-size:clamp(26px,4vw,48px); font-weight:800; letter-spacing:-1.2px; color:#f8fafc; margin-bottom:16px; line-height:1.15;">
-          Let's turn your idea into<br/>
-          <span class="grad-text">a live product.</span>
-        </h2>
-        <h2 data-lang="ml" lang="ml" style="font-size:clamp(24px,3.4vw,40px); font-weight:800; color:#f8fafc; margin-bottom:16px;">
-          നിങ്ങളുടെ ആശയം<br/>
-          <span class="grad-text">യാഥാർത്ഥ്യമാക്കാം.</span>
-        </h2>
-        <p data-lang="en" style="font-size:16px; color:#8b98ad; line-height:1.7; max-width:520px; margin:0 auto 36px;">
-          Message us on WhatsApp for a same-day response, or email for a detailed project brief. No commitment required for the first consultation.
-        </p>
-        <p data-lang="ml" lang="ml" style="font-size:16px; color:#8b98ad; line-height:1.85; max-width:540px; margin:0 auto 36px;">
-          അതേ ദിവസം മറുപടി ലഭിക്കാൻ WhatsApp-ൽ സന്ദേശം അയയ്ക്കൂ. വിശദമായ വിവരങ്ങൾക്ക് ഇമെയിൽ അയയ്ക്കാം. ആദ്യ കൺസൾട്ടേഷന് യാതൊരു ബാധ്യതയുമില്ല.
-        </p>
-        <div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin-bottom:36px;" class="mobile-cta-row">
-          <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-size:15px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            WhatsApp: +91 79945 14263
-          </a>
-          <a href="mailto:arabextechsolutions@gmail.com" class="btn-ghost" style="display:inline-flex; align-items:center; gap:9px; text-decoration:none;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            arabextechsolutions@gmail.com
-          </a>
-        </div>
-        <div style="display:flex; justify-content:center; gap:32px; flex-wrap:wrap;">
-          <div style="display:flex; align-items:center; gap:8px; font-size:13px; color:#8592a8;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>
-            <span data-lang="en">No commitment consultation</span><span data-lang="ml" lang="ml">ബാധ്യതയില്ലാത്ത കൺസൾട്ടേഷൻ</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:8px; font-size:13px; color:#8592a8;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>
-            <span data-lang="en">Same-day response</span><span data-lang="ml" lang="ml">അതേ ദിവസം മറുപടി</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:8px; font-size:13px; color:#8592a8;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>
-            <span data-lang="en">Fixed-scope quotes only</span><span data-lang="ml" lang="ml">മുൻകൂട്ടി ഉറപ്പിച്ച നിരക്ക്</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════
-     FOOTER
-═══════════════════════════════════════ -->
-<footer style="position:relative; z-index:1; border-top:1px solid rgba(255,255,255,0.06); padding:48px clamp(24px,6vw,100px) 36px;">
-  <div style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1.2fr; gap:36px;" class="footer-inner">
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <div style="margin-bottom:14px;">
-        <img src="assets/logo-white.png" alt="Arabex Tech Solutions" style="height:30px; width:auto; display:block;" />
+      <div class="eyebrow"><span class="dot" aria-hidden="true"></span>
+        <span data-lang="en">For shop owners and small businesses</span>
+        <span data-lang="ml" lang="ml">കടയുടമകൾക്കും ചെറുകിട ബിസിനസുകാർക്കും</span>
       </div>
-      <p style="font-size:14px; color:#8b98ad; max-width:340px; line-height:1.7;">Practical technology for growing businesses around the world.</p>
+      <h1 data-lang="en">Right now, someone is searching for <span class="grad-text">what you sell.</span> Will they find you?</h1>
+      <h1 data-lang="ml" lang="ml">ഈ നിമിഷം ആരോ ഒരാൾ, നിങ്ങൾ വിൽക്കുന്നത് ഫോണിൽ <span class="grad-text">തിരയുന്നുണ്ട്.</span> അവർ നിങ്ങളെ കണ്ടെത്തുമോ?</h1>
+      <p class="lead" data-lang="en">If they can't find you on their phone, they go to someone else — every single day. <strong>We put your business where customers can see it, trust it, and message you in one tap.</strong> Simple, affordable, and explained in your language.</p>
+      <p class="lead" data-lang="ml" lang="ml">ഫോണിൽ നിങ്ങളെ കണ്ടില്ലെങ്കിൽ അവർ മറ്റൊരാളുടെ അടുത്തേക്ക് പോകും — എല്ലാ ദിവസവും. <strong>കസ്റ്റമർമാർക്ക് നിങ്ങളെ കാണാനും വിശ്വസിക്കാനും ഒറ്റ ടാപ്പിൽ മെസേജ് അയക്കാനും പറ്റുന്നിടത്ത് ഞങ്ങൾ നിങ്ങളുടെ ബിസിനസിനെ എത്തിക്കും.</strong> ലളിതമായി, കുറഞ്ഞ ചെലവിൽ, നിങ്ങൾക്ക് മനസ്സിലാകുന്ന ഭാഷയിൽ.</p>
+      <div class="cta-row">
+        <a href="start.html" class="btn btn-start">
+          <span data-lang="en">Let's start</span><span data-lang="ml" lang="ml">നമുക്ക് ആരംഭിക്കാം</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20want%20to%20grow%20my%20business%20online." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span data-lang="en">Ask on WhatsApp</span><span data-lang="ml" lang="ml">WhatsApp-ൽ ചോദിക്കാം</span>
+        </a>
+      </div>
+      <p class="reassure">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+        <span data-lang="en">No technical knowledge needed. If you can use WhatsApp, you can do this.</span>
+        <span data-lang="ml" lang="ml">ടെക്നിക്കൽ അറിവ് ഒന്നും വേണ്ട. WhatsApp ഉപയോഗിക്കാൻ അറിയാമെങ്കിൽ ഇതും പറ്റും.</span>
+      </p>
     </div>
-    <nav aria-label="Footer" style="display:flex; flex-direction:column; gap:12px;" class="footer-links">
-      <span style="font-size:12px; font-weight:700; color:#cbd5e1; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:2px;">Explore</span>
-      <a href="#services" style="font-size:14px; color:#8b98ad;">Services</a>
-      <a href="#ai" style="font-size:14px; color:#8b98ad;">AI for Business</a>
-      <a href="#work" style="font-size:14px; color:#8b98ad;">Recent Work</a>
-      <a href="#pricing" style="font-size:14px; color:#8b98ad;">Pricing</a>
-      <a href="#faq" style="font-size:14px; color:#8b98ad;">FAQ</a>
-    </nav>
-    <div style="display:flex; flex-direction:column; gap:12px;">
-      <span style="font-size:12px; font-weight:700; color:#cbd5e1; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:2px;">Contact</span>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech" target="_blank" rel="noopener" style="font-size:14px; color:#8b98ad;">WhatsApp: +91 79945 14263</a>
-      <a href="mailto:arabextechsolutions@gmail.com" style="font-size:14px; color:#8b98ad; word-break:break-all;">arabextechsolutions@gmail.com</a>
-      <span style="font-size:14px; color:#8b98ad;">Alappuzha, Kerala, India</span>
+
+    <div class="rv">
+      <div class="phone" role="img" aria-label="Example: a customer searches for a bakery near them and your shop appears first with a WhatsApp button">
+        <div class="search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span class="typed">bakery near me</span>
+        </div>
+        <div class="result you">
+          <div class="r-name">Your Shop Name <span class="r-badge">YOU</span></div>
+          <div class="r-meta"><span class="r-stars">★★★★★</span> · Open now · 0.4 km</div>
+          <div class="r-actions"><span class="r-wa">WhatsApp</span><span class="r-map">Directions</span></div>
+        </div>
+        <div class="result dim">
+          <div class="r-name">Another shop</div>
+          <div class="r-meta">★★★☆☆ · 1.8 km</div>
+        </div>
+        <div class="result dim">
+          <div class="r-name">Another shop</div>
+          <div class="r-meta">No photos · No timings</div>
+        </div>
+      </div>
+      <p class="phone-note">
+        <span data-lang="en">This is what we help you become: the first one they see.</span>
+        <span data-lang="ml" lang="ml">ഇതാണ് ഞങ്ങൾ ലക്ഷ്യമിടുന്നത്: അവർ ആദ്യം കാണുന്നത് നിങ്ങളെയാകണം.</span>
+      </p>
     </div>
   </div>
-  <div style="max-width:1280px; margin:36px auto 0; padding-top:20px; border-top:1px solid rgba(255,255,255,0.05); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:12px; color:#8592a8;">
-    <span>© 2026 Arabex Tech Solutions. All rights reserved.</span>
-    <span class="footer-division">A division of <a href="https://arabexinternational.com" target="_blank" rel="noopener" style="color:#cbd5e1; font-weight:600;">Arabex International</a><br/>Udyam-registered MSME</span>
+</section>
+
+<!-- PAINS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker"><span data-lang="en">Does this sound familiar?</span><span data-lang="ml" lang="ml">ഇതൊക്കെ നിങ്ങൾക്കും തോന്നിയിട്ടുണ്ടോ?</span></span>
+      <h2 data-lang="en">You work hard every day. <span class="grad-text">But are people seeing it?</span></h2>
+      <h2 data-lang="ml" lang="ml">എല്ലാ ദിവസവും നിങ്ങൾ കഠിനമായി അധ്വാനിക്കുന്നു. <span class="grad-text">പക്ഷേ ആളുകൾ അത് കാണുന്നുണ്ടോ?</span></h2>
+    </div>
+    <div class="pains">
+      <div class="pain rv">
+        <div class="pain-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <p data-lang="en">"Where exactly is your shop?" — customers keep asking.<small>And some of them never reach you.</small></p>
+        <p data-lang="ml" lang="ml">"നിങ്ങളുടെ കട കൃത്യമായി എവിടെയാണ്?" — കസ്റ്റമർമാർ വീണ്ടും വീണ്ടും ചോദിക്കുന്നു.<small>ചിലർ ഒരിക്കലും നിങ്ങളുടെ അടുത്ത് എത്തുന്നുമില്ല.</small></p>
+      </div>
+      <div class="pain rv">
+        <div class="pain-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <p data-lang="en">"Price? Timing? Is it available?" — the same questions, all day long.<small>Your time goes into replying instead of growing.</small></p>
+        <p data-lang="ml" lang="ml">"വില എത്രയാ? എപ്പോ തുറക്കും? സാധനം ഉണ്ടോ?" — ദിവസം മുഴുവൻ ഒരേ ചോദ്യങ്ങൾ.<small>ബിസിനസ് വളർത്തേണ്ട സമയം മറുപടി കൊടുക്കാൻ പോകുന്നു.</small></p>
+      </div>
+      <div class="pain rv">
+        <div class="pain-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6"/></svg></div>
+        <p data-lang="en">People search on Google — and find the shop down the road, not you.<small>Even when you are better.</small></p>
+        <p data-lang="ml" lang="ml">ആളുകൾ Google-ൽ തിരയുമ്പോൾ കാണുന്നത് അടുത്ത കടക്കാരനെയാണ്, നിങ്ങളെയല്ല.<small>നിങ്ങളാണ് മികച്ചതെങ്കിൽ പോലും.</small></p>
+      </div>
+      <div class="pain rv">
+        <div class="pain-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg></div>
+        <p data-lang="en">You want to grow, but "website", "SEO" and "AI" sound confusing and expensive.<small>So it keeps getting postponed.</small></p>
+        <p data-lang="ml" lang="ml">വളരണമെന്നുണ്ട്, പക്ഷേ "വെബ്സൈറ്റ്", "SEO", "AI" എന്നൊക്കെ കേൾക്കുമ്പോൾ ആകെ കൺഫ്യൂഷനും വലിയ ചെലവും പോലെ തോന്നുന്നു.<small>അങ്ങനെ അത് നീണ്ടുപോകുന്നു.</small></p>
+      </div>
+    </div>
+    <p class="turn rv">
+      <span data-lang="en">It doesn't have to be this way. <span class="grad-text">We can fix it — together.</span></span>
+      <span data-lang="ml" lang="ml">ഇനി ഇങ്ങനെ തുടരേണ്ടതില്ല. <span class="grad-text">നമുക്ക് ഒരുമിച്ച് ശരിയാക്കാം.</span></span>
+    </p>
+  </div>
+</section>
+
+<!-- GAINS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker"><span data-lang="en">What changes for you</span><span data-lang="ml" lang="ml">നിങ്ങൾക്ക് എന്ത് മാറ്റം വരും</span></span>
+      <h2 data-lang="en">Your business, <span class="grad-text">working for you</span> — even while you sleep</h2>
+      <h2 data-lang="ml" lang="ml">നിങ്ങൾ ഉറങ്ങുമ്പോഴും <span class="grad-text">നിങ്ങളുടെ ബിസിനസ് പ്രവർത്തിക്കും</span></h2>
+    </div>
+    <div class="gains">
+      <div class="gain rv">
+        <div class="gain-ic" style="background:rgba(103,232,249,0.12); color:#67e8f9;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3 data-lang="en">People find you</h3><h3 data-lang="ml" lang="ml">ആളുകൾ നിങ്ങളെ കണ്ടെത്തും</h3>
+        <p data-lang="en">Show up on Google and Google Maps when customers nearby search for what you offer.</p>
+        <p data-lang="ml" lang="ml">അടുത്തുള്ളവർ തിരയുമ്പോൾ Google-ലും Google Maps-ലും നിങ്ങളുടെ ബിസിനസ് കാണും.</p>
+      </div>
+      <div class="gain rv">
+        <div class="gain-ic" style="background:rgba(165,180,252,0.12); color:#a5b4fc;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 data-lang="en">People trust you</h3><h3 data-lang="ml" lang="ml">ആളുകൾ നിങ്ങളെ വിശ്വസിക്കും</h3>
+        <p data-lang="en">A clean page with your photos, prices, timings and location — everything in one place.</p>
+        <p data-lang="ml" lang="ml">നിങ്ങളുടെ ഫോട്ടോകൾ, വിലകൾ, സമയം, ലൊക്കേഷൻ — എല്ലാം ഒരിടത്ത്, വൃത്തിയായി.</p>
+      </div>
+      <div class="gain rv">
+        <div class="gain-ic" style="background:rgba(37,211,102,0.12); color:#4ade80;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h3 data-lang="en">People message you</h3><h3 data-lang="ml" lang="ml">ആളുകൾ മെസേജ് അയക്കും</h3>
+        <p data-lang="en">One tap and they're on WhatsApp with you, ready to order or book.</p>
+        <p data-lang="ml" lang="ml">ഒറ്റ ടാപ്പിൽ അവർ WhatsApp-ൽ നിങ്ങളുടെ അടുത്തെത്തും — ഓർഡർ ചെയ്യാനോ ബുക്ക് ചെയ്യാനോ തയ്യാറായി.</p>
+      </div>
+      <div class="gain rv">
+        <div class="gain-ic" style="background:rgba(251,191,36,0.12); color:#fbbf24;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3 data-lang="en">You get time back</h3><h3 data-lang="ml" lang="ml">നിങ്ങൾക്ക് സമയം ലാഭം</h3>
+        <p data-lang="en">Common questions get answered automatically — day and night.</p>
+        <p data-lang="ml" lang="ml">സാധാരണ ചോദ്യങ്ങൾക്ക് ഓട്ടോമാറ്റിക്കായി മറുപടി പോകും — രാവും പകലും.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker"><span data-lang="en">Is this for me?</span><span data-lang="ml" lang="ml">ഇത് എനിക്ക് പറ്റുമോ?</span></span>
+      <h2 data-lang="en">If you run a business, <span class="grad-text">yes.</span></h2>
+      <h2 data-lang="ml" lang="ml">നിങ്ങൾക്ക് ഒരു ബിസിനസ് ഉണ്ടെങ്കിൽ, <span class="grad-text">തീർച്ചയായും.</span></h2>
+    </div>
+    <div class="chips rv">
+      <div class="chip"><span aria-hidden="true">🏪</span><b data-lang="en">Shops &amp; stores</b><b data-lang="ml" lang="ml">കടകൾ</b></div>
+      <div class="chip"><span aria-hidden="true">🍰</span><b data-lang="en">Bakeries &amp; restaurants</b><b data-lang="ml" lang="ml">ബേക്കറി, ഹോട്ടൽ</b></div>
+      <div class="chip"><span aria-hidden="true">🩺</span><b data-lang="en">Clinics &amp; pharmacies</b><b data-lang="ml" lang="ml">ക്ലിനിക്, ഫാർമസി</b></div>
+      <div class="chip"><span aria-hidden="true">📚</span><b data-lang="en">Tuition centres &amp; madrasas</b><b data-lang="ml" lang="ml">ട്യൂഷൻ സെൻ്റർ, മദ്രസ</b></div>
+      <div class="chip"><span aria-hidden="true">🧵</span><b data-lang="en">Tailors &amp; boutiques</b><b data-lang="ml" lang="ml">ടെയ്‌ലറിങ്, ബൊട്ടീക്</b></div>
+      <div class="chip"><span aria-hidden="true">✈️</span><b data-lang="en">Travel &amp; homestays</b><b data-lang="ml" lang="ml">ട്രാവൽ, ഹോംസ്റ്റേ</b></div>
+      <div class="chip"><span aria-hidden="true">🔧</span><b data-lang="en">Repair &amp; service shops</b><b data-lang="ml" lang="ml">റിപ്പയർ, സർവീസ്</b></div>
+      <div class="chip"><span aria-hidden="true">💼</span><b data-lang="en">Consultants &amp; agencies</b><b data-lang="ml" lang="ml">കൺസൾട്ടൻസി, ഏജൻസി</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker"><span data-lang="en">How easy is it?</span><span data-lang="ml" lang="ml">എത്ര എളുപ്പമാണ്?</span></span>
+      <h2 data-lang="en">You talk. <span class="grad-text">We build.</span></h2>
+      <h2 data-lang="ml" lang="ml">നിങ്ങൾ പറഞ്ഞാൽ മതി. <span class="grad-text">ബാക്കി ഞങ്ങൾ ചെയ്യും.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="step-n">1</div>
+        <h3 data-lang="en">Send us a message</h3><h3 data-lang="ml" lang="ml">ഒരു മെസേജ് അയക്കൂ</h3>
+        <p data-lang="en">Tell us about your business on WhatsApp, in your own words — Malayalam or English.</p>
+        <p data-lang="ml" lang="ml">നിങ്ങളുടെ ബിസിനസിനെക്കുറിച്ച് WhatsApp-ൽ നിങ്ങളുടെ സ്വന്തം വാക്കുകളിൽ പറയൂ — മലയാളത്തിലോ ഇംഗ്ലീഷിലോ.</p>
+      </div>
+      <div class="step rv">
+        <div class="step-n">2</div>
+        <h3 data-lang="en">We build it for you</h3><h3 data-lang="ml" lang="ml">ഞങ്ങൾ ഉണ്ടാക്കിത്തരും</h3>
+        <p data-lang="en">Your page, Google listing and WhatsApp button — usually ready within 48 hours.</p>
+        <p data-lang="ml" lang="ml">നിങ്ങളുടെ പേജ്, Google ലിസ്റ്റിങ്, WhatsApp ബട്ടൺ — മിക്കവാറും 48 മണിക്കൂറിനുള്ളിൽ തയ്യാർ.</p>
+      </div>
+      <div class="step rv">
+        <div class="step-n">3</div>
+        <h3 data-lang="en">Customers start coming</h3><h3 data-lang="ml" lang="ml">കസ്റ്റമർമാർ വന്നുതുടങ്ങും</h3>
+        <p data-lang="en">People find you, trust you and message you. We stay with you for any changes.</p>
+        <p data-lang="ml" lang="ml">ആളുകൾ നിങ്ങളെ കണ്ടെത്തും, വിശ്വസിക്കും, ബന്ധപ്പെടും. മാറ്റങ്ങൾ വേണമെങ്കിൽ ഞങ്ങൾ കൂടെയുണ്ട്.</p>
+      </div>
+    </div>
+    <p class="easy rv">
+      <span data-lang="en">💬 You don't need a computer, and you don't need to learn anything new.</span>
+      <span data-lang="ml" lang="ml">💬 കമ്പ്യൂട്ടർ വേണ്ട, പുതിയതായി ഒന്നും പഠിക്കേണ്ടതുമില്ല.</span>
+    </p>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section>
+  <div class="wrap">
+    <div class="promise">
+      <div class="prom rv"><b>₹4,999</b><span data-lang="en">Starting price</span><span data-lang="ml" lang="ml">മുതൽ</span></div>
+      <div class="prom rv"><b data-lang="en">48 hours</b><b data-lang="ml" lang="ml">48 മണിക്കൂർ</b><span data-lang="en">Usually ready</span><span data-lang="ml" lang="ml">സാധാരണ തയ്യാറാകാൻ</span></div>
+      <div class="prom rv"><b data-lang="en">Fixed price</b><b data-lang="ml" lang="ml">ഉറപ്പിച്ച വില</b><span data-lang="en">No hidden costs</span><span data-lang="ml" lang="ml">ഒളിഞ്ഞ ചെലവുകളില്ല</span></div>
+      <div class="prom rv"><b data-lang="en">Your language</b><b data-lang="ml" lang="ml">നിങ്ങളുടെ ഭാഷയിൽ</b><span data-lang="en">Malayalam &amp; English</span><span data-lang="ml" lang="ml">മലയാളം &amp; ഇംഗ്ലീഷ്</span></div>
+    </div>
+    <div class="built rv" aria-label="Some of our work">
+      <a href="https://arabexinternational.com/madinah-homestay/" target="_blank" rel="noopener"><span class="ph" aria-hidden="true">M</span>Madeena Home Stay</a>
+      <a href="https://riwaya.blog/" target="_blank" rel="noopener"><img src="assets/work/riwaya.png" alt="" width="34" height="34" loading="lazy">Riwaya</a>
+      <a href="https://arabexinternational.com/aliflaammeem/" target="_blank" rel="noopener"><img src="assets/work/aliflaammeem.png" alt="" width="34" height="34" loading="lazy">Alif Laam Meem</a>
+      <a href="https://arabexinternational.com/miqyas/" target="_blank" rel="noopener"><img src="assets/work/miqyas.png" alt="" width="34" height="34" loading="lazy">Miqyas</a>
+      <a href="https://arabexinternational.com/studyinsaudi/" target="_blank" rel="noopener"><img src="assets/work/studyinsaudi.png" alt="" width="34" height="34" loading="lazy">Study in Saudi</a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section>
+  <div class="wrap">
+    <div class="final rv">
+      <h2 data-lang="en">You built your business with years of hard work.<br><span class="grad-text">Let more people see it.</span></h2>
+      <h2 data-lang="ml" lang="ml">വർഷങ്ങളുടെ അധ്വാനം കൊണ്ടാണ് നിങ്ങൾ ഈ ബിസിനസ് കെട്ടിപ്പടുത്തത്.<br><span class="grad-text">ഇനി കൂടുതൽ ആളുകൾ അത് കാണട്ടെ.</span></h2>
+      <p data-lang="en">See exactly what we do, our prices and our work — then message us when you're ready. No pressure.</p>
+      <p data-lang="ml" lang="ml">ഞങ്ങൾ എന്തൊക്കെ ചെയ്യുന്നു, നിരക്കുകൾ, ഞങ്ങളുടെ വർക്കുകൾ — എല്ലാം കണ്ടുനോക്കൂ. തയ്യാറാകുമ്പോൾ മെസേജ് അയച്ചാൽ മതി. ഒരു നിർബന്ധവുമില്ല.</p>
+      <div class="cta-row">
+        <a href="start.html" class="btn btn-start">
+          <span data-lang="en">Let's start</span><span data-lang="ml" lang="ml">നമുക്ക് ആരംഭിക്കാം</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20want%20to%20grow%20my%20business%20online." target="_blank" rel="noopener" class="btn btn-wa">
+          <span data-lang="en">Ask on WhatsApp</span><span data-lang="ml" lang="ml">WhatsApp-ൽ ചോദിക്കാം</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Arabex Tech Solutions</span>
+    <span>A division of <a href="https://arabexinternational.com" target="_blank" rel="noopener">Arabex International</a></span>
   </div>
 </footer>
 
-<!-- Floating WhatsApp -->
 <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
-  <div class="wa-pulse"></div>
-  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
-<style>
-  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-
-  /* Tablet */
-  @media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr !important; }
-    .desktop-nav { display: none !important; }
-    #hamburger { display: flex !important; }
-    .process-grid { grid-template-columns: 1fr !important; }
-    .ithub-inner { grid-template-columns: 1fr !important; padding: 40px 28px !important; }
-    .ithub-orbit { display: none !important; }
-    .footer-inner { grid-template-columns: 1fr 1fr !important; }
-  }
-
-  /* Mobile */
-  @media (max-width: 640px) {
-    section { padding-top: 44px !important; padding-bottom: 44px !important; }
-    .hero-section { padding-top: 100px !important; padding-bottom: 60px !important; }
-    .section-heading { margin-bottom: 40px !important; }
-    .hero-stats { flex-direction: column !important; align-items: flex-start !important; }
-    .hero-floats { flex-direction: row !important; flex-wrap: wrap !important; justify-content: center !important; }
-    .pricing-popular { margin-top: 0 !important; }
-    .cta-inner { padding: 36px 24px !important; }
-    .ithub-inner { padding: 32px 20px !important; }
-    .ithub-stats { grid-template-columns: 1fr 1fr !important; }
-    .grad-border-wrap { border-radius: 16px !important; padding: 1px !important; }
-    .grad-border-inner { border-radius: 15px !important; }
-    .mobile-cta-row { flex-direction: column !important; }
-    .mobile-cta-row a { width: 100% !important; justify-content: center !important; text-align: center !important; }
-    .wa-float { bottom: 20px !important; right: 16px !important; width: 50px !important; height: 50px !important; }
-    .faq-item button { padding: 18px 16px !important; }
-    .faq-item button span { font-size: 14px !important; }
-    .faq-answer > div { padding: 0 16px 18px !important; }
-    .step-line { display: none; }
-    .footer-inner { grid-template-columns: 1fr !important; gap: 28px !important; }
-    .nav-wa { padding: 9px 11px !important; }
-    #navbar img { height: 26px !important; }
-    .nav-wa-text { display: none; }
-    .browser-mockup { display: none; }
-    .hero-floats-mobile { justify-content: flex-start !important; }
-  }
-
-  @media (max-width: 400px) {
-    .btn-primary, .btn-ghost { padding: 12px 20px !important; font-size: 14px !important; }
-    h1 { letter-spacing: -1px !important; }
-  }
-</style>
-
 <script>
-document.addEventListener('DOMContentLoaded', function () {
+(function () {
+  // Language (shared with the main page, so the choice carries over)
+  var setLang = function (lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)); });
+    try { localStorage.setItem('arabexTechLang', lang); } catch (e) {}
+  };
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.setLang); }); });
+  var saved = null;
+  try { saved = localStorage.getItem('arabexTechLang'); } catch (e) {}
+  setLang(saved === 'ml' ? 'ml' : 'en');
 
-    // Navbar scroll effect
-    const navbar = document.getElementById('navbar');
-    const onScroll = () => {
-      if (window.scrollY > 30) navbar.classList.add('scrolled');
-      else navbar.classList.remove('scrolled');
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-
-    // Hamburger
-    const hamburger = document.getElementById('hamburger');
-    const mobileMenu = document.getElementById('mobileMenu');
-    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
-
-    // Fade-in on scroll
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-    // Close mobile menu on link tap
-    if (mobileMenu) {
-      mobileMenu.querySelectorAll('a').forEach(a => {
-        a.addEventListener('click', () => mobileMenu.classList.remove('open'));
-      });
-    }
-
-    // FAQ accordion
-    document.querySelectorAll('.faq-item button').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const answer = btn.nextElementSibling;
-        const icon = btn.querySelector('.faq-icon');
-        const wasOpen = answer.classList.contains('open');
-        document.querySelectorAll('.faq-answer.open').forEach(a => {
-          a.classList.remove('open');
-          const i = a.previousElementSibling.querySelector('.faq-icon');
-          if (i) i.classList.remove('open');
-        });
-        if (!wasOpen) {
-          answer.classList.add('open');
-          if (icon) icon.classList.add('open');
-        }
-      });
-    });
-
-    // Language toggle (EN / Malayalam), remembered per visitor
-    const setLang = (lang) => {
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
-      try { localStorage.setItem('arabexTechLang', lang); } catch (e) {}
-    };
-    document.querySelectorAll('[data-set-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.setLang)));
-    let saved = null;
-    try { saved = localStorage.getItem('arabexTechLang'); } catch (e) {}
-    setLang(saved === 'ml' ? 'ml' : 'en');
-
-    // Recent work strip: drifts sideways, loops, pauses on hover/touch/focus, swipeable
-    (function () {
-      const vp = document.querySelector('.work-viewport');
-      const track = vp && vp.querySelector('.work-track');
-      if (!vp || !track) return;
-      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const originals = Array.from(track.children);
-      originals.forEach(el => {
-        const c = el.cloneNode(true);
-        c.setAttribute('aria-hidden', 'true'); c.setAttribute('tabindex', '-1');
-        track.appendChild(c);
-      });
-      const half = () => track.scrollWidth / 2;
-      const step = () => (originals[0].getBoundingClientRect().width + 18);
-      let paused = reduce, hold = false, resumeAt = 0, last = 0, acc = 0;
-      const pauseBtn = document.querySelector('[data-work-pause]');
-      const setPaused = (p) => { paused = p; if (pauseBtn) pauseBtn.setAttribute('aria-pressed', String(p)); if (pauseBtn) pauseBtn.setAttribute('aria-label', p ? 'Play moving strip' : 'Pause moving strip'); };
-      setPaused(paused);
-      const wrap = () => {
-        const h = half();
-        if (vp.scrollLeft >= h) vp.scrollLeft -= h;
-        else if (vp.scrollLeft <= 0) vp.scrollLeft += h;
-      };
-      const nudge = () => { resumeAt = performance.now() + 3000; };
-      vp.addEventListener('mouseenter', () => { hold = true; });
-      vp.addEventListener('mouseleave', () => { hold = false; });
-      vp.addEventListener('focusin', () => { hold = true; });
-      vp.addEventListener('focusout', () => { hold = false; });
-      ['pointerdown', 'touchstart', 'wheel'].forEach(ev => vp.addEventListener(ev, nudge, { passive: true }));
-      vp.addEventListener('scroll', () => { if (performance.now() < resumeAt) wrap(); }, { passive: true });
-      document.querySelectorAll('[data-work-dir]').forEach(btn => btn.addEventListener('click', () => {
-        nudge(); wrap();
-        vp.scrollBy({ left: Number(btn.dataset.workDir) * step(), behavior: reduce ? 'auto' : 'smooth' });
-      }));
-      if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!paused));
-      vp.scrollLeft = 1;
-      const tick = (t) => {
-        const dt = last ? Math.min(t - last, 50) : 16; last = t;
-        if (!paused && !hold && t >= resumeAt && !document.hidden) {
-          acc += dt * 0.035;
-          if (acc >= 1) { const px = Math.floor(acc); acc -= px; vp.scrollLeft += px; wrap(); }
-        }
-        requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    })();
-
-    // Click-to-expand service cards
-    document.querySelectorAll('.svc-detail').forEach(detail => {
-      const card = detail.closest('.glass');
-      if (!card || card.classList.contains('svc-card')) return;
-      card.classList.add('svc-card', 'open');
-
-    });
-});
+  // Reveal on scroll
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
 </script>
 </body>
 </html>
