@@ -356,6 +356,15 @@
       opacity: 0.55;
     }
     .svc-card.open .svc-chevron { transform: rotate(180deg); opacity: 1; }
+    /* Phones: card checklists fold behind a "Show details" button */
+    .more-btn {
+      display: none; align-items: center; gap: 6px; margin: -4px 0 14px; padding: 8px 0;
+      background: none; border: none; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; color: #67e8f9;
+    }
+    .more-btn svg { transition: transform .25s ease; }
+    .svc-card.open .more-btn svg { transform: rotate(180deg); }
+    @media (max-width: 680px) { .more-btn { display: inline-flex; } }
+
     .svc-head {
       display: flex;
       align-items: flex-start;
@@ -614,10 +623,10 @@
             </div>
           </div>
           <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
-            <span style="font-size:18px;">🚀</span>
+            <span style="font-size:18px;">📱</span>
             <div>
-              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">Sub-1s</div>
-              <div style="font-size:11px; color:#8b98ad;">Page Load</div>
+              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">Mobile-first</div>
+              <div style="font-size:11px; color:#8b98ad;">Every page</div>
             </div>
           </div>
           <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
@@ -762,12 +771,11 @@
         </div>
         <h3 style="font-size:18px; font-weight:700; color:#f1f5f9; margin-bottom:10px; letter-spacing:-0.3px;">Secure &amp; Reliable</h3>
         <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin-bottom:20px;">
-          Built with speed, performance, and security in mind — plus weekly backups and uptime monitoring so the page stays up.
+          Built with speed and security in mind — HTTPS by default, and quick help on WhatsApp whenever you need a change.
         </p>
         <div class="svc-detail" style="display:flex; flex-direction:column; gap:7px; margin-bottom:24px;">
           <div class="check-item" style="color:#94a3b8;">HTTPS secured by default</div>
-          <div class="check-item" style="color:#94a3b8;">Weekly automated backups</div>
-          <div class="check-item" style="color:#94a3b8;">24/7 uptime monitoring</div>
+          <div class="check-item" style="color:#94a3b8;">Clean, lightweight pages</div>
           <div class="check-item" style="color:#94a3b8;">Priority WhatsApp support</div>
         </div>
         <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27d%20like%20to%20know%20about%20the%20support%20%26%20care%20plan." target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#fbbf24; text-decoration:none; transition:gap 0.2s;">
@@ -1138,67 +1146,67 @@
   <div style="max-width:1280px; margin:0 auto;">
     <div style="text-align:center; margin-bottom:48px;" class="fade-in">
       <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(103,232,249,0.07); border:1px solid rgba(103,232,249,0.2); border-radius:40px; padding:6px 16px; margin-bottom:20px;">
-        <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;">Simple, fixed prices</span>
+        <span style="font-size:12px; font-weight:600; color:#67e8f9; letter-spacing:0.08em; text-transform:uppercase;"><span data-lang="en">Simple, fixed prices</span><span data-lang="ml" lang="ml">ലളിതമായ, ഉറപ്പിച്ച നിരക്കുകൾ</span></span>
       </div>
       <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc; margin-bottom:14px;">
-        Plans That <span class="grad-text">Fit Your Budget</span>
+        <span data-lang="en">Plans That <span class="grad-text">Fit Your Budget</span></span><span data-lang="ml" lang="ml">നിങ്ങളുടെ ബജറ്റിന് <span class="grad-text">ഇണങ്ങുന്ന പ്ലാനുകൾ</span></span>
       </h2>
       <p style="font-size:16px; color:#8b98ad; max-width:560px; margin:0 auto; line-height:1.7;">
-        One-time prices for growing businesses. Your quote is fixed before we start — no surprise bills.
+        <span data-lang="en">One-time prices for growing businesses. Your quote is fixed before we start — no surprise bills.</span><span data-lang="ml" lang="ml">വളരുന്ന ബിസിനസുകൾക്കായി ഒറ്റത്തവണ നിരക്കുകൾ. ജോലി തുടങ്ങുന്നതിന് മുമ്പ് വില ഉറപ്പിക്കും — പിന്നീട് അപ്രതീക്ഷിത ബില്ലുകളില്ല.</span>
       </p>
     </div>
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:24px; align-items:stretch;">
       <div class="glass price-card fade-in" style="position:relative;">
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Starter Page</h3>
+        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;"><span data-lang="en">Starter Page</span><span data-lang="ml" lang="ml">സ്റ്റാർട്ടർ പേജ്</span></h3>
         <div class="price-amount">₹4,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">One fast, mobile-first page that gets customers to call or message you.</p>
+        <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
+        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">One fast, mobile-first page that gets customers to call or message you.</span><span data-lang="ml" lang="ml">ഉപഭോക്താക്കൾ നിങ്ങളെ വിളിക്കാനോ മെസേജ് അയക്കാനോ സഹായിക്കുന്ന, ഫോണിൽ വേഗത്തിൽ തുറക്കുന്ന ഒരു പേജ്.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Single landing page</div>
-          <div class="check-item" style="color:#94a3b8;">WhatsApp &amp; one-tap call buttons</div>
-          <div class="check-item" style="color:#94a3b8;">Google Maps &amp; business hours</div>
-          <div class="check-item" style="color:#94a3b8;">Ready in 48 hours</div>
-          <div class="check-item" style="color:#94a3b8;">1 round of revisions</div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Single landing page</span><span data-lang="ml" lang="ml">ഒരു ലാൻഡിംഗ് പേജ്</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">WhatsApp &amp; one-tap call buttons</span><span data-lang="ml" lang="ml">WhatsApp, ഒറ്റ ടാപ്പ് കോൾ ബട്ടണുകൾ</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Google Maps &amp; business hours</span><span data-lang="ml" lang="ml">Google Maps, പ്രവർത്തന സമയം</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Ready in 48 hours</span><span data-lang="ml" lang="ml">48 മണിക്കൂറിനുള്ളിൽ തയ്യാർ</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">1 round of revisions</span><span data-lang="ml" lang="ml">ഒരു തവണ തിരുത്തലുകൾ</span></div>
         </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Starter%20Page%20%28%E2%82%B94%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Start with Starter</a>
+        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Starter%20Page%20%28%E2%82%B94%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;"><span data-lang="en">Start with Starter</span><span data-lang="ml" lang="ml">സ്റ്റാർട്ടർ തിരഞ്ഞെടുക്കാം</span></a>
       </div>
       <div class="glass price-card fade-in pricing-popular" style="position:relative;">
-        <span style="position:absolute; top:-12px; left:32px; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#030910; background:linear-gradient(135deg,#06b6d4,#10b981); padding:4px 12px; border-radius:20px;">Most popular</span>
-        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Business Website</h3>
+        <span style="position:absolute; top:-12px; left:32px; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#030910; background:linear-gradient(135deg,#06b6d4,#10b981); padding:4px 12px; border-radius:20px;"><span data-lang="en">Most popular</span><span data-lang="ml" lang="ml">ഏറ്റവും ജനപ്രിയം</span></span>
+        <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;"><span data-lang="en">Business Website</span><span data-lang="ml" lang="ml">ബിസിനസ് വെബ്സൈറ്റ്</span></h3>
         <div class="price-amount">₹12,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">A complete site for an established shop, clinic, institute or office.</p>
+        <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
+        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">A complete site for an established shop, clinic, institute or office.</span><span data-lang="ml" lang="ml">കട, ക്ലിനിക്, സ്ഥാപനം, ഓഫീസ് എന്നിവയ്ക്കുള്ള സമ്പൂർണ്ണ വെബ്സൈറ്റ്.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Up to 5 pages</div>
-          <div class="check-item" style="color:#94a3b8;">Google Business Profile setup</div>
-          <div class="check-item" style="color:#94a3b8;">Basic SEO so customers find you</div>
-          <div class="check-item" style="color:#94a3b8;">Enquiry &amp; WhatsApp integration</div>
-          <div class="check-item" style="color:#94a3b8;">2 rounds of revisions</div>
-          <div class="check-item" style="color:#94a3b8;">1 month free care</div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Up to 5 pages</span><span data-lang="ml" lang="ml">5 പേജുകൾ വരെ</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Google Business Profile setup</span><span data-lang="ml" lang="ml">Google Business Profile സജ്ജീകരണം</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Basic SEO so customers find you</span><span data-lang="ml" lang="ml">കസ്റ്റമർമാർ കണ്ടെത്താൻ അടിസ്ഥാന SEO</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Enquiry &amp; WhatsApp integration</span><span data-lang="ml" lang="ml">അന്വേഷണ ഫോമും WhatsApp കണക്ഷനും</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">2 rounds of revisions</span><span data-lang="ml" lang="ml">രണ്ട് തവണ തിരുത്തലുകൾ</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">1 month free care</span><span data-lang="ml" lang="ml">ഒരു മാസം സൗജന്യ പരിപാലനം</span></div>
         </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20Website%20plan%20%28%E2%82%B912%2C999%29." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Choose Business</a>
+        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20Website%20plan%20%28%E2%82%B912%2C999%29." target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;"><span data-lang="en">Choose Business</span><span data-lang="ml" lang="ml">ബിസിനസ് തിരഞ്ഞെടുക്കാം</span></a>
       </div>
       <div class="glass price-card fade-in" style="position:relative;">
         <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Business + AI</h3>
         <div class="price-amount">₹24,999</div>
-        <div class="price-note">one-time</div>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;">Your website plus AI that answers customers and cuts admin work.</p>
+        <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
+        <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">Your website plus AI that answers customers and cuts admin work.</span><span data-lang="ml" lang="ml">നിങ്ങളുടെ വെബ്സൈറ്റും, കസ്റ്റമർമാർക്ക് മറുപടി നൽകുകയും ഓഫീസ് ജോലി കുറയ്ക്കുകയും ചെയ്യുന്ന AI-യും.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
-          <div class="check-item" style="color:#94a3b8;">Everything in Business Website</div>
-          <div class="check-item" style="color:#94a3b8;">WhatsApp AI auto-reply agent</div>
-          <div class="check-item" style="color:#94a3b8;">Price &amp; catalogue sharing on request</div>
-          <div class="check-item" style="color:#94a3b8;">AI assistant setup for your team</div>
-          <div class="check-item" style="color:#94a3b8;">3 months free care</div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Everything in Business Website</span><span data-lang="ml" lang="ml">ബിസിനസ് വെബ്സൈറ്റിലെ എല്ലാം</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">WhatsApp AI auto-reply agent</span><span data-lang="ml" lang="ml">WhatsApp AI ഓട്ടോ-റിപ്ലൈ</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">Price &amp; catalogue sharing on request</span><span data-lang="ml" lang="ml">ചോദിക്കുമ്പോൾ വിലയും കാറ്റലോഗും അയക്കും</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">AI assistant setup for your team</span><span data-lang="ml" lang="ml">ടീമിന് AI അസിസ്റ്റൻ്റ് സജ്ജീകരണം</span></div>
+          <div class="check-item" style="color:#94a3b8;"><span data-lang="en">3 months free care</span><span data-lang="ml" lang="ml">മൂന്ന് മാസം സൗജന്യ പരിപാലനം</span></div>
         </div>
-        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20%2B%20AI%20plan%20%28%E2%82%B924%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;">Talk About Business + AI</a>
+        <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%27m%20interested%20in%20the%20Business%20%2B%20AI%20plan%20%28%E2%82%B924%2C999%29." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;"><span data-lang="en">Talk About Business + AI</span><span data-lang="ml" lang="ml">Business + AI-യെക്കുറിച്ച് സംസാരിക്കാം</span></a>
       </div>
     </div>
     <div class="glass fade-in" style="margin-top:24px; padding:24px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;">
       <div style="max-width:720px;">
-        <h3 style="font-size:16px; font-weight:700; color:#f1f5f9; margin-bottom:6px;">Care plan — ₹999 / month <span style="font-weight:500; color:#8b98ad;">(optional)</span></h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7;">Small edits, backups, uptime monitoring and priority WhatsApp support. Domain and hosting are billed at cost, with no markup. Da'wah projects get reduced rates or free support.</p>
+        <h3 style="font-size:16px; font-weight:700; color:#f1f5f9; margin-bottom:6px;"><span data-lang="en">Care plan — ₹999 / month <span style="font-weight:500; color:#8b98ad;">(optional)</span></span><span data-lang="ml" lang="ml">പരിപാലന പ്ലാൻ — ₹999 / മാസം <span style="font-weight:500; color:#8b98ad;">(ആവശ്യമെങ്കിൽ)</span></span></h3>
+        <p style="font-size:14px; color:#8b98ad; line-height:1.7;"><span data-lang="en">Small edits, updates and priority WhatsApp support. Domain and hosting are billed at cost, with no markup. Da'wah projects get reduced rates or free support.</span><span data-lang="ml" lang="ml">ചെറിയ മാറ്റങ്ങൾ, അപ്ഡേറ്റുകൾ, WhatsApp വഴി മുൻഗണനാ സപ്പോർട്ട്. ഡൊമെയ്നും ഹോസ്റ്റിംഗും യഥാർത്ഥ ചെലവിൽ, ലാഭം ചേർക്കാതെ. ദഅ്‌വ പ്രോജക്റ്റുകൾക്ക് കുറഞ്ഞ നിരക്കോ സൗജന്യ സപ്പോർട്ടോ.</span></p>
       </div>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20have%20a%20question%20about%20pricing." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;">Ask a pricing question</a>
+      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20have%20a%20question%20about%20pricing." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;"><span data-lang="en">Ask a pricing question</span><span data-lang="ml" lang="ml">നിരക്കിനെക്കുറിച്ച് ചോദിക്കാം</span></a>
     </div>
   </div>
 </section>
@@ -1274,7 +1282,7 @@
 
     <div style="text-align:center; margin-bottom:36px;" class="fade-in">
       <h2 style="font-size:clamp(28px,3.5vw,46px); font-weight:800; letter-spacing:-1px; color:#f8fafc;">
-        Questions, <span class="grad-text">Answered</span>
+        <span data-lang="en">Questions, <span class="grad-text">Answered</span></span><span data-lang="ml" lang="ml">സംശയങ്ങൾക്ക് <span class="grad-text">മറുപടി</span></span>
       </h2>
     </div>
 
@@ -1282,72 +1290,72 @@
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">What do you need from me to get started?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">What do you need from me to get started?</span><span data-lang="ml" lang="ml">തുടങ്ങാൻ ഞാൻ എന്തൊക്കെ തരണം?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Your logo, a short description of what you offer, and your contact details. If you have photos or existing marketing material, send those too. We will tell you exactly what is missing before we begin — no long forms to fill in.
+            <span data-lang="en">Your logo, a short description of what you offer, and your contact details. If you have photos or existing marketing material, send those too. We will tell you exactly what is missing before we begin — no long forms to fill in.</span><span data-lang="ml" lang="ml">നിങ്ങളുടെ ലോഗോ, നിങ്ങൾ എന്താണ് നൽകുന്നത് എന്നതിൻ്റെ ചെറിയ വിവരണം, കോൺടാക്റ്റ് വിവരങ്ങൾ. ഫോട്ടോകളോ മറ്റ് പരസ്യ സാമഗ്രികളോ ഉണ്ടെങ്കിൽ അതും അയക്കൂ. എന്തെങ്കിലും കുറവുണ്ടെങ്കിൽ തുടങ്ങുന്നതിന് മുമ്പ് ഞങ്ങൾ കൃത്യമായി പറയും — നീണ്ട ഫോമുകൾ പൂരിപ്പിക്കേണ്ടതില്ല.</span>
           </div>
         </div>
       </div>
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How long does it take?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">How long does it take?</span><span data-lang="ml" lang="ml">എത്ര സമയം എടുക്കും?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Most landing pages are ready within a few days once we have your content. AI setups depend on what you want automated, so we agree a timeline with you after a short conversation.
+            <span data-lang="en">Most landing pages are ready within a few days once we have your content. AI setups depend on what you want automated, so we agree a timeline with you after a short conversation.</span><span data-lang="ml" lang="ml">വിവരങ്ങൾ കിട്ടിയാൽ മിക്ക ലാൻഡിംഗ് പേജുകളും കുറച്ച് ദിവസങ്ങൾക്കുള്ളിൽ തയ്യാറാകും. AI സജ്ജീകരണം എന്താണ് ഓട്ടോമേറ്റ് ചെയ്യേണ്ടത് എന്നതിനെ ആശ്രയിച്ചിരിക്കും; ഒരു ചെറിയ സംസാരത്തിന് ശേഷം സമയപരിധി ഒരുമിച്ച് തീരുമാനിക്കാം.</span>
           </div>
         </div>
       </div>
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How is pricing handled?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">How is pricing handled?</span><span data-lang="ml" lang="ml">നിരക്ക് എങ്ങനെയാണ്?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Pages start at ₹4,999 and full business websites at ₹12,999 — see the plans above. We confirm a fixed quote with you before any work starts, so the price you agree is the price you pay.
+            <span data-lang="en">Pages start at ₹4,999 and full business websites at ₹12,999 — see the plans above. We confirm a fixed quote with you before any work starts, so the price you agree is the price you pay.</span><span data-lang="ml" lang="ml">പേജുകൾ ₹4,999 മുതലും സമ്പൂർണ്ണ ബിസിനസ് വെബ്സൈറ്റുകൾ ₹12,999 മുതലും — മുകളിലെ പ്ലാനുകൾ കാണുക. ജോലി തുടങ്ങുന്നതിന് മുമ്പ് ഉറപ്പിച്ച നിരക്ക് നിങ്ങളുമായി സമ്മതിക്കും; സമ്മതിച്ച വില തന്നെയാണ് നിങ്ങൾ നൽകുക.</span>
           </div>
         </div>
       </div>
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">Can you update the page later?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">Can you update the page later?</span><span data-lang="ml" lang="ml">പിന്നീട് പേജിൽ മാറ്റങ്ങൾ വരുത്താമോ?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            Yes. Send us the change over WhatsApp and we will handle it. Small edits are usually done the same or next working day.
+            <span data-lang="en">Yes. Send us the change over WhatsApp and we will handle it. Small edits are usually done the same or next working day.</span><span data-lang="ml" lang="ml">തീർച്ചയായും. മാറ്റം WhatsApp-ൽ അയച്ചാൽ ഞങ്ങൾ ചെയ്തുതരും. ചെറിയ മാറ്റങ്ങൾ സാധാരണ അതേ ദിവസമോ അടുത്ത പ്രവൃത്തി ദിവസമോ പൂർത്തിയാകും.</span>
           </div>
         </div>
       </div>
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">Do I need to know anything technical?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">Do I need to know anything technical?</span><span data-lang="ml" lang="ml">എനിക്ക് ടെക്നിക്കൽ കാര്യങ്ങൾ അറിയണോ?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            No. We handle the setup, the hosting, and the technical side. You tell us about your business and we take it from there.
+            <span data-lang="en">No. We handle the setup, the hosting, and the technical side. You tell us about your business and we take it from there.</span><span data-lang="ml" lang="ml">വേണ്ട. സജ്ജീകരണവും ഹോസ്റ്റിംഗും ടെക്നിക്കൽ കാര്യങ്ങളും ഞങ്ങൾ നോക്കിക്കോളാം. നിങ്ങളുടെ ബിസിനസിനെക്കുറിച്ച് പറഞ്ഞാൽ മതി, ബാക്കി ഞങ്ങൾ ചെയ്യും.</span>
           </div>
         </div>
       </div>
 
       <div class="glass faq-item" style="overflow:hidden;">
         <button style="width:100%; text-align:left; padding:22px 24px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-          <span style="font-size:15px; font-weight:600; color:#e2e8f0;">How do I reach you?</span>
+          <span style="font-size:15px; font-weight:600; color:#e2e8f0;"><span data-lang="en">How do I reach you?</span><span data-lang="ml" lang="ml">നിങ്ങളെ എങ്ങനെ ബന്ധപ്പെടാം?</span></span>
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            WhatsApp is fastest — message +91 79945 14263 and you will usually hear back the same day. You can also email arabextechsolutions@gmail.com if you prefer to write in detail.
+            <span data-lang="en">WhatsApp is fastest — message +91 79945 14263 and you will usually hear back the same day. You can also email arabextechsolutions@gmail.com if you prefer to write in detail.</span><span data-lang="ml" lang="ml">WhatsApp ആണ് ഏറ്റവും വേഗം — +91 79945 14263-ലേക്ക് മെസേജ് അയച്ചാൽ സാധാരണ അതേ ദിവസം മറുപടി കിട്ടും. വിശദമായി എഴുതാനാണെങ്കിൽ arabextechsolutions@gmail.com-ലേക്ക് ഇമെയിൽ ചെയ്യാം.</span>
           </div>
         </div>
       </div>
@@ -1602,13 +1610,37 @@ document.addEventListener('DOMContentLoaded', function () {
       requestAnimationFrame(tick);
     })();
 
-    // Click-to-expand service cards
-    document.querySelectorAll('.svc-detail').forEach(detail => {
-      const card = detail.closest('.glass');
-      if (!card || card.classList.contains('svc-card')) return;
-      card.classList.add('svc-card', 'open');
-
-    });
+    // Card checklists: open on bigger screens, folded behind "Show details" on phones
+    (function () {
+      const phone = window.matchMedia('(max-width: 680px)');
+      const cards = [];
+      document.querySelectorAll('#services .glass, #ai .glass, #dawah .glass').forEach(card => {
+        const first = card.querySelector('.check-item');
+        if (!first) return;
+        const list = first.parentElement;
+        list.classList.add('svc-detail');
+        card.classList.add('svc-card');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'more-btn';
+        btn.setAttribute('aria-expanded', 'false');
+        btn.innerHTML = '<span class="lbl-more"><span data-lang="en">Show details</span><span data-lang="ml" lang="ml">വിശദാംശങ്ങൾ കാണാം</span></span>' +
+          '<span class="lbl-less" hidden><span data-lang="en">Hide details</span><span data-lang="ml" lang="ml">ചുരുക്കാം</span></span>' +
+          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+        list.before(btn);
+        const sync = () => {
+          const open = card.classList.contains('open');
+          btn.setAttribute('aria-expanded', String(open));
+          btn.querySelector('.lbl-more').hidden = open;
+          btn.querySelector('.lbl-less').hidden = !open;
+        };
+        btn.addEventListener('click', () => { card.classList.toggle('open'); sync(); });
+        cards.push({ card, sync });
+      });
+      const apply = () => cards.forEach(c => { c.card.classList.toggle('open', !phone.matches); c.sync(); });
+      apply();
+      if (phone.addEventListener) phone.addEventListener('change', apply);
+    })();
 });
 </script>
 </body>
