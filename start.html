@@ -386,6 +386,11 @@
     }
     .lang-toggle button[aria-pressed="true"] { background: rgba(103,232,249,0.14); color: #e2e8f0; }
 
+    /* Currency switch (₹ / $) */
+    html.cur-usd .cur-inr { display: none !important; }
+    html:not(.cur-usd) .cur-usd { display: none !important; }
+    .cur-switch { margin-top: 22px; }
+
     /* Card footer links (AI cards) */
     .card-link { display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; text-decoration:none; margin-top:22px; transition:gap 0.2s; }
     .card-link:hover { gap:10px; }
@@ -632,7 +637,7 @@
           <div class="glass" style="padding:10px 18px; display:flex; align-items:center; gap:8px;">
             <span style="font-size:18px;">💰</span>
             <div>
-              <div style="font-size:14px; font-weight:700; color:#f1f5f9;">₹4,999</div>
+              <div style="font-size:14px; font-weight:700; color:#f1f5f9;"><span class="cur-inr">₹4,999</span><span class="cur-usd">$99</span></div>
               <div style="font-size:11px; color:#8b98ad;">Starting price</div>
             </div>
           </div>
@@ -1154,11 +1159,15 @@
       <p style="font-size:16px; color:#8b98ad; max-width:560px; margin:0 auto; line-height:1.7;">
         <span data-lang="en">One-time prices for growing businesses. Your quote is fixed before we start — no surprise bills.</span><span data-lang="ml" lang="ml">വളരുന്ന ബിസിനസുകൾക്കായി ഒറ്റത്തവണ നിരക്കുകൾ. ജോലി തുടങ്ങുന്നതിന് മുമ്പ് വില ഉറപ്പിക്കും — പിന്നീട് അപ്രതീക്ഷിത ബില്ലുകളില്ല.</span>
       </p>
+      <div class="lang-toggle cur-switch" role="group" aria-label="Currency">
+        <button type="button" data-set-cur="inr" aria-pressed="true">₹ INR</button>
+        <button type="button" data-set-cur="usd" aria-pressed="false">$ USD</button>
+      </div>
     </div>
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:24px; align-items:stretch;">
       <div class="glass price-card fade-in" style="position:relative;">
         <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;"><span data-lang="en">Starter Page</span><span data-lang="ml" lang="ml">സ്റ്റാർട്ടർ പേജ്</span></h3>
-        <div class="price-amount">₹4,999</div>
+        <div class="price-amount"><span class="cur-inr">₹4,999</span><span class="cur-usd">$99</span></div>
         <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
         <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">One fast, mobile-first page that gets customers to call or message you.</span><span data-lang="ml" lang="ml">ഉപഭോക്താക്കൾ നിങ്ങളെ വിളിക്കാനോ മെസേജ് അയക്കാനോ സഹായിക്കുന്ന, ഫോണിൽ വേഗത്തിൽ തുറക്കുന്ന ഒരു പേജ്.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
@@ -1173,7 +1182,7 @@
       <div class="glass price-card fade-in pricing-popular" style="position:relative;">
         <span style="position:absolute; top:-12px; left:32px; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#030910; background:linear-gradient(135deg,#06b6d4,#10b981); padding:4px 12px; border-radius:20px;"><span data-lang="en">Most popular</span><span data-lang="ml" lang="ml">ഏറ്റവും ജനപ്രിയം</span></span>
         <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;"><span data-lang="en">Business Website</span><span data-lang="ml" lang="ml">ബിസിനസ് വെബ്സൈറ്റ്</span></h3>
-        <div class="price-amount">₹12,999</div>
+        <div class="price-amount"><span class="cur-inr">₹12,999</span><span class="cur-usd">$249</span></div>
         <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
         <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">A complete site for an established shop, clinic, institute or office.</span><span data-lang="ml" lang="ml">കട, ക്ലിനിക്, സ്ഥാപനം, ഓഫീസ് എന്നിവയ്ക്കുള്ള സമ്പൂർണ്ണ വെബ്സൈറ്റ്.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
@@ -1188,7 +1197,7 @@
       </div>
       <div class="glass price-card fade-in" style="position:relative;">
         <h3 style="font-size:17px; font-weight:700; color:#f1f5f9; margin-bottom:14px;">Business + AI</h3>
-        <div class="price-amount">₹24,999</div>
+        <div class="price-amount"><span class="cur-inr">₹24,999</span><span class="cur-usd">$449</span></div>
         <div class="price-note"><span data-lang="en">one-time</span><span data-lang="ml" lang="ml">ഒറ്റത്തവണ</span></div>
         <p style="font-size:14px; color:#8b98ad; line-height:1.7; margin:18px 0 18px;"><span data-lang="en">Your website plus AI that answers customers and cuts admin work.</span><span data-lang="ml" lang="ml">നിങ്ങളുടെ വെബ്സൈറ്റും, കസ്റ്റമർമാർക്ക് മറുപടി നൽകുകയും ഓഫീസ് ജോലി കുറയ്ക്കുകയും ചെയ്യുന്ന AI-യും.</span></p>
         <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:28px;">
@@ -1203,8 +1212,8 @@
     </div>
     <div class="glass fade-in" style="margin-top:24px; padding:24px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;">
       <div style="max-width:720px;">
-        <h3 style="font-size:16px; font-weight:700; color:#f1f5f9; margin-bottom:6px;"><span data-lang="en">Care plan — ₹999 / month <span style="font-weight:500; color:#8b98ad;">(optional)</span></span><span data-lang="ml" lang="ml">പരിപാലന പ്ലാൻ — ₹999 / മാസം <span style="font-weight:500; color:#8b98ad;">(ആവശ്യമെങ്കിൽ)</span></span></h3>
-        <p style="font-size:14px; color:#8b98ad; line-height:1.7;"><span data-lang="en">Small edits, updates and priority WhatsApp support. Domain and hosting are billed at cost, with no markup. Da'wah projects get reduced rates or free support.</span><span data-lang="ml" lang="ml">ചെറിയ മാറ്റങ്ങൾ, അപ്ഡേറ്റുകൾ, WhatsApp വഴി മുൻഗണനാ സപ്പോർട്ട്. ഡൊമെയ്നും ഹോസ്റ്റിംഗും യഥാർത്ഥ ചെലവിൽ, ലാഭം ചേർക്കാതെ. ദഅ്‌വ പ്രോജക്റ്റുകൾക്ക് കുറഞ്ഞ നിരക്കോ സൗജന്യ സപ്പോർട്ടോ.</span></p>
+        <h3 style="font-size:16px; font-weight:700; color:#f1f5f9; margin-bottom:6px;"><span data-lang="en">Care plan — <span class="cur-inr">₹999</span><span class="cur-usd">$19</span> / month <span style="font-weight:500; color:#8b98ad;">(optional)</span></span><span data-lang="ml" lang="ml">പരിപാലന പ്ലാൻ — <span class="cur-inr">₹999</span><span class="cur-usd">$19</span> / മാസം <span style="font-weight:500; color:#8b98ad;">(ആവശ്യമെങ്കിൽ)</span></span></h3>
+        <p style="font-size:14px; color:#8b98ad; line-height:1.7;"><span data-lang="en">Small edits, updates and priority WhatsApp support. Domain and hosting are billed at cost, with no markup. Da'wah projects get reduced rates or free support.<span class="cur-usd"> Outside India? Pay in US dollars by card through Razorpay, or by international bank transfer.</span></span><span data-lang="ml" lang="ml">ചെറിയ മാറ്റങ്ങൾ, അപ്ഡേറ്റുകൾ, WhatsApp വഴി മുൻഗണനാ സപ്പോർട്ട്. ഡൊമെയ്നും ഹോസ്റ്റിംഗും യഥാർത്ഥ ചെലവിൽ, ലാഭം ചേർക്കാതെ. ദഅ്‌വ പ്രോജക്റ്റുകൾക്ക് കുറഞ്ഞ നിരക്കോ സൗജന്യ സപ്പോർട്ടോ.</span></p>
       </div>
       <a href="https://wa.me/917994514263?text=Hello%20Arabex%20Tech%2C%20I%20have%20a%20question%20about%20pricing." target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none; white-space:nowrap;"><span data-lang="en">Ask a pricing question</span><span data-lang="ml" lang="ml">നിരക്കിനെക്കുറിച്ച് ചോദിക്കാം</span></a>
     </div>
@@ -1319,7 +1328,7 @@
         </button>
         <div class="faq-answer">
           <div style="padding:0 24px 22px; font-size:14px; color:#8b98ad; line-height:1.8;">
-            <span data-lang="en">Pages start at ₹4,999 and full business websites at ₹12,999 — see the plans above. We confirm a fixed quote with you before any work starts, so the price you agree is the price you pay.</span><span data-lang="ml" lang="ml">പേജുകൾ ₹4,999 മുതലും സമ്പൂർണ്ണ ബിസിനസ് വെബ്സൈറ്റുകൾ ₹12,999 മുതലും — മുകളിലെ പ്ലാനുകൾ കാണുക. ജോലി തുടങ്ങുന്നതിന് മുമ്പ് ഉറപ്പിച്ച നിരക്ക് നിങ്ങളുമായി സമ്മതിക്കും; സമ്മതിച്ച വില തന്നെയാണ് നിങ്ങൾ നൽകുക.</span>
+            <span data-lang="en">Pages start at <span class="cur-inr">₹4,999</span><span class="cur-usd">$99</span> and full business websites at <span class="cur-inr">₹12,999</span><span class="cur-usd">$249</span> — see the plans above. We confirm a fixed quote with you before any work starts, so the price you agree is the price you pay. Clients outside India pay in US dollars by card through Razorpay, or by international bank transfer.</span><span data-lang="ml" lang="ml">പേജുകൾ <span class="cur-inr">₹4,999</span><span class="cur-usd">$99</span> മുതലും സമ്പൂർണ്ണ ബിസിനസ് വെബ്സൈറ്റുകൾ <span class="cur-inr">₹12,999</span><span class="cur-usd">$249</span> മുതലും — മുകളിലെ പ്ലാനുകൾ കാണുക. ജോലി തുടങ്ങുന്നതിന് മുമ്പ് ഉറപ്പിച്ച നിരക്ക് നിങ്ങളുമായി സമ്മതിക്കും; സമ്മതിച്ച വില തന്നെയാണ് നിങ്ങൾ നൽകുക. ഇന്ത്യക്ക് പുറത്തുള്ളവർക്ക് Razorpay വഴി കാർഡ് ഉപയോഗിച്ചോ അന്താരാഷ്ട്ര ബാങ്ക് ട്രാൻസ്ഫർ വഴിയോ യുഎസ് ഡോളറിൽ പണമടയ്ക്കാം.</span>
           </div>
         </div>
       </div>
@@ -1562,6 +1571,24 @@ document.addEventListener('DOMContentLoaded', function () {
     let saved = null;
     try { saved = localStorage.getItem('arabexTechLang'); } catch (e) {}
     setLang(saved === 'ml' ? 'ml' : 'en');
+
+    // Currency switch (₹ / $): remembered per visitor; visitors outside India's time zone see $ first
+    const setCur = (cur) => {
+      document.documentElement.classList.toggle('cur-usd', cur === 'usd');
+      document.querySelectorAll('[data-set-cur]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setCur === cur)));
+    };
+    document.querySelectorAll('[data-set-cur]').forEach(b => b.addEventListener('click', () => {
+      setCur(b.dataset.setCur);
+      try { localStorage.setItem('arabexTechCur', b.dataset.setCur); } catch (e) {}
+    }));
+    let savedCur = null;
+    try { savedCur = localStorage.getItem('arabexTechCur'); } catch (e) {}
+    if (savedCur !== 'inr' && savedCur !== 'usd') {
+      let tz = '';
+      try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+      savedCur = (tz && tz !== 'Asia/Kolkata' && tz !== 'Asia/Calcutta') ? 'usd' : 'inr';
+    }
+    setCur(savedCur);
 
     // Recent work strip: drifts sideways, loops, pauses on hover/touch/focus, swipeable
     (function () {
