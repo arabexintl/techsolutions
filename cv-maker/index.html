@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabex CV Maker</title>
+<meta name="claude:search" content="A free CV and resume maker for Gulf jobs and Arab university scholarships. A person fills in one form, with help in English or Malayalam, taps ready-made work lines, and gets matching CVs in English and Arabic as PDF files. Four designs, live preview, a check before sending. White form beside a bright blue desk with two paper pages.">
+<meta name="description" content="Fill in one form and get your CV in English and Arabic. Free, no sign-up, and your details stay on your phone.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="welcome">
+<header>
+  <div class="brand"><img src="icon.svg" alt="" width="36" height="36"><span>Arabex CV Maker</span></div>
+  <div class="seg" role="group" aria-label="Help language"><button id="ui-en" type="button">English</button><button id="ui-ml" type="button" lang="ml">മലയാളം</button></div>
+</header>
+<main>
+  <section id="panel" aria-live="off"></section>
+  <aside id="stage" aria-label="CV preview">
+    <div id="tools"></div>
+    <div id="desk"></div>
+  </aside>
+</main>
+<nav id="bar"></nav>
+<div id="toast" role="status"></div>
+<noscript>This CV maker needs JavaScript. Please turn it on in your browser.</noscript>
+<script src="lib/bidi.min.js"></script>
+<script src="data.js"></script>
+<script src="layout.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
