@@ -1,4 +1,4 @@
-# Gulf CV maker
+# Arabex CV Maker
 
 Static page, no build step and no server. Everything a person types stays in their browser (localStorage).
 

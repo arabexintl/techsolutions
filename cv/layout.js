@@ -346,7 +346,7 @@ async function makePDF(d, lang) {
     }
   }
   doc.setTitle(`${cv.c.name.s}, ${lang === 'ar' ? 'السيرة الذاتية' : 'CV'}`, { showInWindowTitleBar: true });
-  doc.setAuthor(cv.c.name.s); doc.setCreator('CV maker by Arabex Tech Solutions'); doc.setLanguage(lang);
+  doc.setAuthor(cv.c.name.s); doc.setCreator('Arabex CV Maker'); doc.setLanguage(lang);
   return doc.save();
 }
 
