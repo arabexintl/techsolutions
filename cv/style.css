@@ -24,8 +24,8 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .seg{display:inline-flex;background:var(--field);border-radius:10px;padding:3px}
 .seg button{border:0;background:none;min-height:38px;padding:2px 14px;border-radius:8px;font-weight:600;color:var(--soft)}
 .seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #0b1c3f40}
-main{flex:1;display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);min-height:0}
-#panel{overflow-y:auto;padding:26px clamp(16px,2.4vw,32px) 40px;scroll-padding:20px}
+main{flex:1;display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);min-height:0}
+#panel{position:relative;overflow-y:auto;padding:26px clamp(16px,2.4vw,32px) 40px;scroll-padding:20px}
 #stage{background:var(--desk);overflow:hidden;display:flex;flex-direction:column}
 #desk{flex:1;overflow:auto;padding:22px clamp(16px,4vw,56px) 60px;position:relative}
 #bar{display:none}
@@ -133,9 +133,10 @@ input[type=range]{padding:0;min-height:30px;background:none;accent-color:var(--b
 #toast button{pointer-events:auto;border:0;background:none;color:var(--sun);font-weight:700;min-height:32px;margin-left:8px;text-decoration:underline}
 .ask{background:var(--sunbg);border-radius:10px;padding:12px 14px;margin:10px 0;color:var(--ink)}
 
+@media(min-width:861px){body{overflow:hidden}}
 @media(max-width:860px){
   html,body{height:auto}
-  main{display:block}
+  main{display:block;position:relative}
   #panel{padding-bottom:110px}
   .welcome #panel{padding-bottom:28px}
   body:not(.welcome) #stage{display:none}
