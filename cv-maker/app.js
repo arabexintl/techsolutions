@@ -161,8 +161,7 @@ const VIEWS = {
     <div class="row">${canShare() ? act('share', t('Share the PDF', 'PDF പങ്കിടുക'), 'btn alt') : ''}${act('copy', t('Copy as text for job websites', 'ജോബ് വെബ്സൈറ്റുകൾക്കായി ടെക്സ്റ്റ് പകർത്തുക'), 'link')}</div>
     <div class="foot"><p>${t('Your details are saved only in this browser. They are never sent to us.', 'നിങ്ങളുടെ വിവരങ്ങൾ ഈ ബ്രൗസറിൽ മാത്രമാണ് സേവ് ചെയ്യുന്നത്. ഞങ്ങൾക്ക് അയക്കുന്നില്ല.')}</p>
     <div class="row">${act('backup', t('Save my details as a file', 'വിവരങ്ങൾ ഫയലായി സൂക്ഷിക്കുക'), 'link')}<label class="link" style="cursor:pointer;display:inline-flex;align-items:center">${t('Open a saved file', 'സേവ് ചെയ്ത ഫയൽ തുറക്കുക')}<input type="file" id="restore" accept=".json,application/json" style="position:absolute;opacity:0;width:1px;min-height:1px;height:1px;padding:0"></label>${act('clear', t('Delete everything', 'എല്ലാം മായ്ക്കുക'), 'link')}</div>
-    ${clearing ? `<div class="ask"><p>${t('This removes all your details from this browser. Save them as a file first if you may need them again.', 'ഈ ബ്രൗസറിൽ നിന്ന് എല്ലാ വിവരങ്ങളും മായും. വീണ്ടും വേണ്ടിവരുമെങ്കിൽ ആദ്യം ഫയലായി സൂക്ഷിക്കുക.')}</p><div class="row">${act('clearyes', t('Delete everything', 'എല്ലാം മായ്ക്കുക'), 'btn')}${act('clearno', t('Keep my details', 'മായ്ക്കേണ്ട'), 'link')}</div></div>` : ''}
-    <p>${t('Free, by', 'സൗജന്യം,')} <a href="https://arabexinternational.com/techsolutions/" target="_blank" rel="noopener">Arabex Tech Solutions</a>. ${t('We also build websites for small businesses.', 'ചെറുകിട ബിസിനസുകൾക്ക് വെബ്സൈറ്റും ഞങ്ങൾ ഉണ്ടാക്കുന്നു.')}</p></div>`; },
+    ${clearing ? `<div class="ask"><p>${t('This removes all your details from this browser. Save them as a file first if you may need them again.', 'ഈ ബ്രൗസറിൽ നിന്ന് എല്ലാ വിവരങ്ങളും മായും. വീണ്ടും വേണ്ടിവരുമെങ്കിൽ ആദ്യം ഫയലായി സൂക്ഷിക്കുക.')}</p><div class="row">${act('clearyes', t('Delete everything', 'എല്ലാം മായ്ക്കുക'), 'btn')}${act('clearno', t('Keep my details', 'മായ്ക്കേണ്ട'), 'link')}</div></div>` : ''}</div>`; },
 };
 
 const findJob = s => { const k = (s || '').trim().toLowerCase(); return k && (JOBS.find(j => j.en.toLowerCase() === k || (j.en_f || '').toLowerCase() === k) || JOBS.find(j => k.includes(j.en.toLowerCase()))); };
@@ -284,6 +283,7 @@ async function pdf(l, how) {
 }
 
 /* ---------- Drawing the screen ---------- */
+const CREDIT = '<p class="credit" lang="en" dir="ltr">Designed by <a href="https://arabexinternational.com/techsolutions/" target="_blank" rel="noopener">Arabex Tech Solutions <span aria-hidden="true">↗</span></a></p>';
 let loaded = {};
 function fonts() {
   const fam = shown().design === 'classic' ? 'CVSerif' : 'CVSans';
@@ -322,6 +322,7 @@ function draw() {
     panel.innerHTML = `${d.example ? `<div class="ask"><p>${t('This is a made-up example. Change anything to see how it works.', 'ഇതൊരു സാങ്കൽപ്പിക ഉദാഹരണമാണ്. എന്തും മാറ്റിനോക്കാം.')}</p>${act('home', t('Start my own CV', 'എന്റെ CV തുടങ്ങുക'), 'link')}</div>` : ''}<nav class="steps" aria-label="${t('Steps', 'ഘട്ടങ്ങൾ')}">${S.map(s => `<button type="button" data-a="step" data-v="${s[0]}" ${s[0] === step ? 'aria-current="step"' : ''}>${s[1]}</button>`).join('')}</nav>${VIEWS[step]()}
       ${i < S.length - 1 ? `<div class="nextrow">${i ? act('back', t('Back', 'പിന്നോട്ട്'), 'link') : '<span></span>'}${act('next', t('Next: ', 'അടുത്തത്: ') + S[i + 1][1], 'btn')}</div>` : ''}${lists()}`;
   }
+  panel.insertAdjacentHTML('beforeend', CREDIT);
   if (focus) { const e = document.getElementById(focus); if (e) e.focus({ preventScroll: true }); }
   const on = panel.querySelector('.steps [aria-current]'); if (on) on.parentNode.scrollLeft = on.offsetLeft - 70;
   drawTools(); drawBar(); later();
