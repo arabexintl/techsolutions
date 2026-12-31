@@ -309,7 +309,7 @@ function drawBar() {
   bar.innerHTML = d ? `${act('see', seeing ? t('Back to the form', 'ഫോമിലേക്ക്') : t('See my CV', 'CV കാണുക'), 'btn alt')}${seeing ? act('pdf', lang === 'ar' ? t('Download Arabic CV', 'അറബി CV ഡൗൺലോഡ്') : t('Download English CV', 'ഇംഗ്ലീഷ് CV ഡൗൺലോഡ്'), 'btn', `data-v="${lang}"`) : step === 'check' ? act('see', t('Choose a design', 'ഡിസൈൻ തിരഞ്ഞെടുക്കുക'), 'btn') : act('next', t('Next', 'അടുത്തത്'), 'btn')}` : '';
 }
 function draw() {
-  document.documentElement.lang = ui; document.title = 'Arabex CV Maker';
+  document.documentElement.lang = ui; document.title = d ? 'Arabex CV Maker' : t('Arabex CV Maker: free CV in English and Arabic for Gulf jobs', 'Arabex CV Maker: ഗൾഫ് ജോലിക്ക് സൗജന്യ CV');
   $('#ui-en').setAttribute('aria-pressed', ui === 'en'); $('#ui-ml').setAttribute('aria-pressed', ui === 'ml');
   document.body.classList.toggle('welcome', !d); document.body.classList.toggle('see', !!d && seeing);
   const focus = document.activeElement && document.activeElement.id;
