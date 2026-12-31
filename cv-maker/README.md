@@ -8,4 +8,4 @@ Static page, no build step and no server. Everything a person types stays in the
 - `fonts/`: cut-down IBM Plex Sans Arabic (renamed CV Sans), Amiri (CV Serif) and Anek Malayalam, all under the OFL licence.
 - `lib/`: pdf-lib, @pdf-lib/fontkit and bidi-js, all MIT. The first two load only when someone downloads a PDF.
 
-`index.html` has a `noindex` tag while this is a preview. Remove it at launch.
+`share.png` is the picture shown when the link is shared. The page is open to search engines.
